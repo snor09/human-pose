@@ -1,0 +1,25 @@
+{
+  "names": ["Pelvic Tilts", "Supine Pelvic Tilt", "Posterior Pelvic Tilt"],
+  "views": ["left"],
+  "balance": false,
+  "contacts": {"foot": "floor"},
+  "pose": {
+    "pelvis": -90,
+    "hip": {"flexion": 58, "abduction": 2},
+    "knee": 122,
+    "hand": "relaxed",
+    "shoulder": {"flexion": -4, "abduction": 28, "rotation": -7},
+    "elbow": {"flexion": 139, "pronation": -74},
+    "wrist": {"flexion": 44, "deviation": -30}
+  },
+  "frames": [
+    {
+      "pose": {"pelvis": -77, "spine": -15, "neck": 2, "hip": {"flexion": 71}},
+      "caption": "Relax: a small gap under the lower back"
+    },
+    {
+      "pose": {"pelvis": -101, "spine": 12, "neck": -1, "hip": {"flexion": 47}},
+      "caption": "Press the lower back flat to the floor"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "names": ["Supine Knee Circles", "Lying Knee Circles"],
+  "views": ["three-quarter", "top"],
+  "pose": {
+    "pelvis": -90,
+    "hip": {"flexion": 58, "abduction": 2},
+    "knee": 112,
+    "hand": "open",
+    "shoulder": {"flexion": -10, "abduction": 14},
+    "elbow": {"flexion": 6, "pronation": 60}
+  },
+  "frames": [
+    {
+      "pose": {"hip_l": {"flexion": 108, "abduction": -5}, "hip_r": {"flexion": 108, "abduction": -5}},
+      "caption": "Knees together, close to the chest"
+    },
+    {
+      "pose": {"hip_l": {"flexion": 94, "abduction": 9}, "hip_r": {"flexion": 94, "abduction": -19}},
+      "caption": "To one side"
+    },
+    {
+      "pose": {"hip_l": {"flexion": 80, "abduction": -5}, "hip_r": {"flexion": 80, "abduction": -5}},
+      "caption": "Away from the chest"
+    },
+    {
+      "pose": {"hip_l": {"flexion": 94, "abduction": -19}, "hip_r": {"flexion": 94, "abduction": 9}},
+      "caption": "To the other side, then change direction"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "names": ["Belly Breathing", "Abdominal Breathing", "Deep Breathing"],
+  "views": ["three-quarter", "top"],
+  "contacts": {"foot": "floor"},
+  "pose": {
+    "pelvis": -90,
+    "hip": {"flexion": 58, "abduction": 2},
+    "knee": 122,
+    "hand": "open",
+    "shoulder": {"flexion": -25, "abduction": 20, "rotation": -6},
+    "elbow": {"flexion": 116, "pronation": 1},
+    "wrist": {"flexion": 76}
+  },
+  "frames": [
+    {"caption": "Hands on the belly: it rises as you breathe in and falls as you breathe out"}
+  ]
+}

@@ -13,7 +13,7 @@ Paths below are relative to this skill's folder.
 
 ## Workflow
 
-1. **Find the pose.** Run `python scripts/render.py --list`. It prints every preset with its other names: single poses first, then `asanas/`, then `exercises/`, which have several frames.
+1. **Find the pose.** Run `python scripts/render.py --list`. It prints every preset with its other names: single poses first, then `asanas/`, then `exercises/`, drawn step by step.
 2. **Write the spec** as a UTF-8 JSON file, starting from the preset.
 3. **Render a PNG:** `python scripts/render.py spec.json -o out.png`. `-o` can be repeated, for example with an `.svg`.
 4. **Read the warnings and look at the PNG.** The warnings catch joints beyond their range, limbs going through each other, missed contacts and lost balance. They cannot tell whether it is the right exercise: only looking does. Compare it with how the movement is really done: what touches the floor, where the knees and elbows point, which way the palms face.
@@ -29,7 +29,7 @@ The script knows English names, and Sanskrit ones for asanas. You are the transl
 | "panca piana", "développé couché" | `bench-press` |
 | "cane a testa in giù", "下犬式" | `downward-dog` |
 
-- Pick by movement, not by word. A "bridge" in a workout is `glute-bridge`; in a yoga class it is `bridge`. A "squat" to follow step by step is `bodyweight-squat`; `squat` is only the low position. In the same way the two-step push-up is `floor-push-up`; `push-up` is only the top.
+- Pick by movement, not by word. A "bridge" in a workout is `glute-bridge`, or `low-glute-bridge` when it must be gentle; in a yoga class it is `bridge`. A "squat" to follow step by step is `bodyweight-squat`; `squat` is only the low position. In the same way the two-step push-up is `floor-push-up`; `push-up` is only the top.
 - If nothing in the list is the same movement, build it (see below) and say that it is not a ready-made one. Do not hand over a similar exercise under the requested name: someone may train with it.
 - If the name could mean two different movements and the context does not settle it, ask.
 

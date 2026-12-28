@@ -1,0 +1,34 @@
+{
+  "names": ["Lower Trunk Rotations", "Supine Trunk Rotation", "Lying Knee Rolls", "Knee Rolls"],
+  "views": ["three-quarter", "top"],
+  "balance": false,
+  "pose": {
+    "pelvis": -90,
+    "hip": {"flexion": 62, "abduction": -5},
+    "knee": 118,
+    "hand": "open",
+    "shoulder": {"flexion": -4, "abduction": 75},
+    "elbow": {"flexion": 4, "pronation": -80}
+  },
+  "frames": [
+    {"caption": "Knees bent and together, arms out"},
+    {
+      "pose": {
+        "pelvis": {"pitch": -60, "turn": 90, "roll": 90},
+        "spine": {"twist": -30},
+        "hip_l": {"flexion": 60.7, "abduction": 17, "rotation": 12},
+        "hip_r": {"flexion": 58.4, "abduction": -26.8, "rotation": -12.8}
+      },
+      "caption": "Lower the knees to one side, shoulders on the floor"
+    },
+    {
+      "pose": {
+        "pelvis": {"pitch": -60, "turn": -90, "roll": -90},
+        "spine": {"twist": 30},
+        "hip_l": {"flexion": 58.4, "abduction": -26.8, "rotation": -12.8},
+        "hip_r": {"flexion": 60.7, "abduction": 17, "rotation": 12}
+      },
+      "caption": "Back through the centre, then to the other side"
+    }
+  ]
+}

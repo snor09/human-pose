@@ -1,0 +1,31 @@
+{
+  "names": ["Cat-Camel", "Cat Cow Stretch", "Cat-Camel Stretch"],
+  "views": ["left"],
+  "contacts": {"hand": "floor"},
+  "pose": {"knee": 90, "ankle": -50, "hand": "open", "elbow": {"flexion": 3, "pronation": 80}, "wrist": -80},
+  "frames": [
+    {
+      "pose": {
+        "pelvis": 110,
+        "spine": -34,
+        "neck": -30,
+        "hip": {"flexion": 110, "abduction": 2},
+        "shoulder": {"flexion": 76, "abduction": 4}
+      },
+      "caption": "Arch: belly down, look ahead"
+    },
+    {
+      "pose": {
+        "pelvis": 40,
+        "spine": 55,
+        "neck": 42,
+        "hip": {"flexion": 40, "abduction": 2},
+        "shoulder": {"flexion": 98, "abduction": 2},
+        "knee": 97,
+        "ankle": -58,
+        "elbow": {"flexion": 8, "pronation": 80}
+      },
+      "caption": "Round: back up, head down"
+    }
+  ]
+}

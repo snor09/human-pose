@@ -1,0 +1,29 @@
+{
+  "names": ["Low Bridge", "Gentle Bridge", "Small Glute Bridge"],
+  "views": ["right"],
+  "contacts": {"foot": "floor"},
+  "pose": {"hip": {"abduction": 4}, "hand": "open"},
+  "frames": [
+    {
+      "pose": {
+        "pelvis": -90,
+        "hip": 58,
+        "knee": 122,
+        "shoulder": {"flexion": -10, "abduction": 10},
+        "elbow": {"flexion": 6, "pronation": 60}
+      },
+      "caption": "Back on the floor, feet close to the hips"
+    },
+    {
+      "pose": {
+        "pelvis": -104,
+        "hip": {"flexion": 35},
+        "knee": 126,
+        "shoulder": {"flexion": -19, "abduction": 10},
+        "elbow": {"flexion": 6, "pronation": 60},
+        "neck": 14
+      },
+      "caption": "Lift the hips a little and come straight down"
+    }
+  ]
+}
