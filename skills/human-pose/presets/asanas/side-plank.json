@@ -1,0 +1,10 @@
+{
+  "names": ["Vasishtasana"],
+  "pose": {
+    "pelvis": {"roll": 65},
+    "shoulder_l": {"abduction": 67, "rotation": -20},
+    "shoulder_r": {"abduction": 113},
+    "hand": "open"
+  },
+  "contacts": {"hand_l": "floor"}
+}

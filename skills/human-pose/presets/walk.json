@@ -1,0 +1,18 @@
+{
+  "pose": {
+    "pelvis": {"turn": -4},
+    "spine": {"twist": 8},
+    "neck": {"twist": -4},
+    "hip_l": 26,
+    "knee_l": 6,
+    "ankle_l": 4,
+    "hip_r": -12,
+    "knee_r": 40,
+    "ankle_r": 0,
+    "toes_r": 30,
+    "shoulder_l": {"flexion": -20, "abduction": 7},
+    "shoulder_r": {"flexion": 22, "abduction": 7},
+    "elbow": 24
+  },
+  "contacts": {"foot_l": "floor", "toes_r": "floor"}
+}

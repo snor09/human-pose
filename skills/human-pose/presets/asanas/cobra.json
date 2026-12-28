@@ -1,0 +1,15 @@
+{
+  "names": ["Bhujangasana"],
+  "pose": {
+    "pelvis": 86,
+    "spine": -34,
+    "neck": -20,
+    "hip": {"flexion": -4, "abduction": 3},
+    "ankle": -55,
+    "shoulder": {"flexion": -10, "abduction": 10},
+    "elbow": {"flexion": 105, "pronation": 80},
+    "wrist": -60,
+    "hand": "open"
+  },
+  "contacts": {"hand": "floor"}
+}

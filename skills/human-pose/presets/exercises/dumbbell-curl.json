@@ -1,0 +1,27 @@
+{
+  "names": ["Biceps Curl", "Bicep Curl", "Dumbbell Biceps Curl"],
+  "preset": "standing",
+  "props": [
+    {"type": "dumbbell", "at": "hands"}
+  ],
+  "pose": {
+    "hand": "grip",
+    "shoulder": {"abduction": 12}
+  },
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {
+      "pose": {
+        "elbow": {"flexion": 8, "pronation": 0}
+      },
+      "caption": "Arms down"
+    },
+    {
+      "pose": {
+        "elbow": {"flexion": 125, "pronation": -70},
+        "shoulder": {"rotation": 12}
+      },
+      "caption": "Curl without moving the elbows"
+    }
+  ]
+}

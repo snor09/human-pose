@@ -1,0 +1,19 @@
+{
+  "names": ["Pullup", "Overhand Pull-Up"],
+  "ground": false,
+  "balance": false,
+  "props": [{"type": "barbell", "at": [0, 2.5, 0], "grip": 0.58, "plates": 0}],
+  "contacts": {"hand": "barbell"},
+  "pose": {"hand": "grip", "knee": 25, "hip": 5, "ankle": -30},
+  "views": ["three-quarter-back", "left"],
+  "frames": [
+    {
+      "pose": {"shoulder": {"flexion": 172, "abduction": 14}, "elbow": {"flexion": 20, "pronation": 80}},
+      "caption": "Hang with the arms straight"
+    },
+    {
+      "pose": {"pelvis": -8, "shoulder": {"flexion": 10, "abduction": 40}, "elbow": {"flexion": 145, "pronation": 80}},
+      "caption": "Pull up until the chin is over the bar"
+    }
+  ]
+}

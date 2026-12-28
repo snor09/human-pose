@@ -1,0 +1,15 @@
+{
+  "names": ["Adho Mukha Shvanasana", "Downward-Facing Dog"],
+  "pose": {
+    "pelvis": 134,
+    "neck": 8,
+    "hip": {"flexion": 94, "abduction": 4},
+    "ankle": 10,
+    "toes": 40,
+    "shoulder": {"flexion": 178, "abduction": 5},
+    "elbow": {"pronation": 80},
+    "wrist": -45,
+    "hand": "open"
+  },
+  "contacts": {"toes": "floor", "hand": "floor"}
+}

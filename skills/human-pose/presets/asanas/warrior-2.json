@@ -1,0 +1,17 @@
+{
+  "names": ["Virabhadrasana II", "Virabhadrasana 2", "Warrior II"],
+  "pose": {
+    "pelvis": {"turn": 30},
+    "spine": {"twist": -30},
+    "neck": {"twist": 60},
+    "shoulder": {"abduction": 90, "rotation": -10},
+    "hip_l": {"flexion": 35, "abduction": 36, "rotation": 39},
+    "hip_r": {"flexion": -4, "abduction": 24, "rotation": 4},
+    "knee_l": {"flexion": 47},
+    "knee_r": {"flexion": 32},
+    "ankle_l": {"flexion": -3, "inversion": -15},
+    "ankle_r": {"flexion": 28, "inversion": 17},
+    "hand": "open"
+  },
+  "contacts": {"foot": "floor"}
+}

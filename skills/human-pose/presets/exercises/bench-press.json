@@ -1,0 +1,55 @@
+{
+  "names": ["Barbell Bench Press", "Flat Bench Press", "Chest Press"],
+  "preset": "supine",
+  "on": "bench",
+  "props": [
+    {
+      "type": "bench",
+      "at": [0, -0.5],
+      "size": [0.3, 0.45, 1.2]
+    }
+  ],
+  "pose": {
+    "hip": {"flexion": -6, "abduction": 18},
+    "knee": 88,
+    "ankle": 0,
+    "hand": "grip",
+    "shoulder": {"flexion": 60, "abduction": 60},
+    "elbow": 80
+  },
+  "contacts": {"foot": "floor", "hand": "barbell"},
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {
+      "props": [
+        {
+          "type": "bench",
+          "at": [0, -0.5],
+          "size": [0.3, 0.45, 1.2]
+        },
+        {
+          "type": "barbell",
+          "at": "hands"
+        }
+      ],
+      "contacts": {"hand": null},
+      "pose": {"shoulder": {"flexion": 88, "abduction": 12}, "elbow": {"flexion": 5, "pronation": 90}},
+      "caption": "Arms straight, bar over the shoulders"
+    },
+    {
+      "props": [
+        {
+          "type": "bench",
+          "at": [0, -0.5],
+          "size": [0.3, 0.45, 1.2]
+        },
+        {
+          "type": "barbell",
+          "at": [0, 0.74, -0.33],
+          "grip": 0.65
+        }
+      ],
+      "caption": "Lower the bar to the chest"
+    }
+  ]
+}

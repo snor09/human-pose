@@ -1,0 +1,15 @@
+{
+  "names": ["Trikonasana", "Utthita Trikonasana", "Extended Triangle"],
+  "pose": {
+    "pelvis": {"pitch": 20, "roll": 20, "turn": 59},
+    "spine": {"flexion": 26, "side": 43, "twist": -53},
+    "shoulder_l": {"flexion": 53, "abduction": 70},
+    "shoulder_r": {"flexion": 3, "abduction": 94},
+    "hip_l": {"flexion": 56, "abduction": 23, "rotation": 23},
+    "hip_r": {"flexion": -9, "abduction": -10, "rotation": 31},
+    "ankle_l": {"flexion": -19, "inversion": 4},
+    "ankle_r": {"flexion": 7, "inversion": -16},
+    "hand": "open"
+  },
+  "contacts": {"foot": "floor"}
+}

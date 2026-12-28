@@ -1,0 +1,12 @@
+{
+  "names": ["Virabhadrasana III", "Virabhadrasana 3", "Warrior III"],
+  "pose": {
+    "pelvis": 85,
+    "neck": -20,
+    "hip_r": {"flexion": 90, "abduction": -6},
+    "hip_l": -3,
+    "shoulder": {"flexion": 175, "abduction": 5},
+    "hand": "open"
+  },
+  "contacts": {"foot_r": "floor"}
+}

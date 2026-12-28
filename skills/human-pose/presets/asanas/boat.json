@@ -1,0 +1,13 @@
+{
+  "names": ["Navasana", "Naukasana", "Paripurna Navasana"],
+  "pose": {
+    "pelvis": -38,
+    "spine": 5,
+    "neck": 15,
+    "hip": 90,
+    "ankle": -20,
+    "shoulder": {"flexion": 55, "abduction": 4},
+    "hand": "open"
+  },
+  "balance": false
+}

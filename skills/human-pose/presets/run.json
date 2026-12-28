@@ -1,0 +1,19 @@
+{
+  "pose": {
+    "pelvis": {"pitch": 10, "turn": -6},
+    "spine": {"flexion": 4, "twist": 14},
+    "neck": {"flexion": -8, "twist": -8},
+    "hip_l": {"flexion": 68},
+    "knee_l": {"flexion": 95},
+    "ankle_l": {"flexion": 5},
+    "hip_r": {"flexion": -14},
+    "knee_r": {"flexion": 16},
+    "ankle_r": {"flexion": -28},
+    "toes_r": {"flexion": 40},
+    "shoulder_l": {"flexion": -42, "abduction": 10},
+    "shoulder_r": {"flexion": 38, "abduction": 8},
+    "elbow": {"flexion": 92},
+    "hand": "fist"
+  },
+  "balance": false
+}

@@ -1,0 +1,61 @@
+{
+  "names": ["Barbell Deadlift", "Conventional Deadlift"],
+  "props": [
+    {"type": "barbell", "at": "hands", "plates": 0.225}
+  ],
+  "contacts": {"foot": "floor", "hand": "barbell"},
+  "pose": {"hand": "grip"},
+  "views": ["left"],
+  "frames": [
+    {
+      "pose": {
+        "pelvis": 58,
+        "spine": 4,
+        "neck": -25,
+        "hip": {"flexion": 124, "abduction": 8, "rotation": 8},
+        "knee": 88,
+        "ankle": 20,
+        "shoulder": {"flexion": 62, "abduction": 10, "rotation": -18},
+        "elbow": {"flexion": 0, "pronation": 75}
+      },
+      "caption": "Flat back, bar close to the shins",
+      "props": [
+        {
+          "type": "barbell",
+          "at": [0, 0.225, 0.33],
+          "plates": 0.225,
+          "grip": 0.56
+        }
+      ]
+    },
+    {
+      "pose": {
+        "pelvis": 32,
+        "spine": 3,
+        "neck": -15,
+        "hip": {"flexion": 52, "abduction": 5, "rotation": 5},
+        "knee": 25,
+        "ankle": 5,
+        "shoulder": {"flexion": 35, "abduction": 12, "rotation": -18},
+        "elbow": {"flexion": 0, "pronation": 75}
+      },
+      "caption": "Push the floor away",
+      "props": [
+        {
+          "type": "barbell",
+          "at": [0, 0.64, 0.33],
+          "plates": 0.225,
+          "grip": 0.56
+        }
+      ]
+    },
+    {
+      "pose": {
+        "hip": {"abduction": 5, "rotation": 5},
+        "shoulder": {"flexion": 8, "abduction": 14, "rotation": -18},
+        "elbow": {"flexion": 4, "pronation": 75}
+      },
+      "caption": "Stand tall"
+    }
+  ]
+}

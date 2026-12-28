@@ -1,0 +1,62 @@
+{
+ "body": "female",
+ "views": [
+  "front",
+  "three-quarter-right"
+ ],
+ "pose": {
+  "pelvis": {
+   "roll": 5
+  },
+  "spine": {
+   "side": -7
+  },
+  "neck": {
+   "side": 5,
+   "twist": 18
+  },
+  "shoulder_r": {
+   "flexion": -45.8,
+   "abduction": 38.8,
+   "rotation": -35.5
+  },
+  "elbow_r": {
+   "flexion": 100.5,
+   "pronation": -20.8
+  },
+  "wrist_r": {
+   "flexion": -32.5,
+   "deviation": 30
+  },
+  "shoulder_l": {
+   "abduction": 7
+  },
+  "elbow_l": {
+   "flexion": 12
+  },
+  "hip_l": {
+   "abduction": -2
+  },
+  "knee_l": {
+   "flexion": 0
+  },
+  "hip_r": {
+   "flexion": 14,
+   "abduction": 14,
+   "rotation": 18
+  },
+  "knee_r": {
+   "flexion": 22.5
+  },
+  "ankle_r": {
+   "flexion": -14.8,
+   "inversion": 11.7
+  },
+  "ankle_l": {
+   "flexion": 0,
+   "inversion": -7.5
+  },
+  "hand_r": "open"
+ },
+ "size": 620
+}

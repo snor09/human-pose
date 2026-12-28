@@ -1,0 +1,9 @@
+{
+ "preset": "lunge",
+ "body": "female",
+ "views": [
+  "three-quarter",
+  "left"
+ ],
+ "size": 620
+}

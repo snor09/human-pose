@@ -1,0 +1,37 @@
+{
+  "names": ["Side Plank on Knees", "Modified Side Plank"],
+  "views": ["three-quarter"],
+  "balance": false,
+  "pose": {
+    "shoulder_r": {"abduction": 68},
+    "elbow_r": {"flexion": 90, "pronation": 0},
+    "hand_r": "fist",
+    "hip": {"flexion": 0},
+    "knee": 90,
+    "ankle": -40,
+    "hand_l": "open",
+    "shoulder_l": {"flexion": -45.8, "abduction": 38.8, "rotation": -35.5},
+    "elbow_l": {"flexion": 100.5, "pronation": -20.8},
+    "wrist_l": {"flexion": -32.5, "deviation": 30}
+  },
+  "frames": [
+    {
+      "pose": {
+        "pelvis": {"roll": -72},
+        "spine": {"side": 28},
+        "neck": {"side": 10},
+        "hip_r": {"abduction": -18},
+        "hip_l": {"abduction": 18},
+        "shoulder_r": {"abduction": 44}
+      },
+      "caption": "Elbow under the shoulder, hip on the floor"
+    },
+    {
+      "pose": {
+        "pelvis": {"roll": -68},
+        "neck": {"side": 8}
+      },
+      "caption": "Lift the hips: shoulders to knees in line"
+    }
+  ]
+}

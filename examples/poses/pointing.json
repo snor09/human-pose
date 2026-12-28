@@ -1,0 +1,38 @@
+{
+ "body": "male",
+ "views": [
+  "front",
+  "three-quarter-right"
+ ],
+ "pose": {
+  "spine": {
+   "twist": 10
+  },
+  "neck": {
+   "twist": 40
+  },
+  "shoulder_l": {
+   "flexion": 20,
+   "abduction": 84,
+   "raise": 6
+  },
+  "elbow_l": {
+   "flexion": 4,
+   "pronation": 70
+  },
+  "hand_l": "point",
+  "shoulder_r": {
+   "abduction": 8
+  },
+  "elbow_r": {
+   "flexion": 18
+  },
+  "hip": {
+   "abduction": 5
+  },
+  "ankle": {
+   "inversion": 5
+  }
+ },
+ "size": 620
+}

@@ -1,0 +1,12 @@
+{
+  "names": ["Sukhasana", "Easy", "Cross-Legged"],
+  "pose": {
+    "shoulder": {"flexion": -6, "abduction": 19, "rotation": 11},
+    "elbow": {"flexion": 100, "pronation": 60},
+    "hip_l": {"flexion": 120, "abduction": 33, "rotation": 53},
+    "hip_r": {"flexion": 119, "abduction": 31, "rotation": 53},
+    "knee_l": {"flexion": 131},
+    "knee_r": {"flexion": 110},
+    "ankle": {"flexion": -10, "inversion": 25}
+  }
+}

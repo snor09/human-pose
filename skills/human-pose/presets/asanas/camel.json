@@ -1,0 +1,14 @@
+{
+  "names": ["Ushtrasana", "Ustrasana"],
+  "pose": {
+    "pelvis": -28,
+    "spine": -34,
+    "neck": -35,
+    "hip": {"flexion": -28, "abduction": 3},
+    "knee": 103,
+    "ankle": 10,
+    "toes": 60,
+    "shoulder": {"flexion": -50, "abduction": 4},
+    "hand": "open"
+  }
+}

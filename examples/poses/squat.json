@@ -1,0 +1,9 @@
+{
+ "preset": "squat",
+ "body": "male",
+ "views": [
+  "three-quarter",
+  "left"
+ ],
+ "size": 620
+}

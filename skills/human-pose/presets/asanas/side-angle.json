@@ -1,0 +1,20 @@
+{
+  "names": ["Parshvakonasana", "Utthita Parsvakonasana", "Extended Side Angle"],
+  "pose": {
+    "pelvis": {"pitch": 35, "roll": 10, "turn": 22},
+    "spine": {"flexion": -33, "side": 36, "twist": -49},
+    "neck": {"side": -10, "twist": -10},
+    "shoulder_l": {"flexion": -23, "abduction": 67, "rotation": 2},
+    "shoulder_r": {"flexion": -5, "abduction": 170},
+    "elbow_l": {"flexion": 78},
+    "hip_l": {"flexion": 75, "abduction": 45, "rotation": 36},
+    "hip_r": {"flexion": 30, "abduction": 16, "rotation": 6},
+    "knee_l": {"flexion": 50},
+    "knee_r": {"flexion": 24},
+    "ankle_l": {"inversion": -16},
+    "ankle_r": {"flexion": 28, "inversion": 24},
+    "hand_l": "open",
+    "hand_r": "open"
+  },
+  "contacts": {"foot": "floor"}
+}

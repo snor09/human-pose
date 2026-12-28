@@ -1,0 +1,25 @@
+{
+  "names": ["Clam", "Side-Lying Clam"],
+  "views": ["three-quarter"],
+  "balance": false,
+  "contacts": {"hand_l": "floor"},
+  "pose": {
+    "pelvis": {"roll": -90},
+    "shoulder_r": {"flexion": 172, "abduction": -2},
+    "elbow_r": 110,
+    "shoulder_l": {"flexion": 39, "abduction": 0},
+    "elbow_l": 95,
+    "hip": 45,
+    "hip_l": {"abduction": -10},
+    "knee": 90
+  },
+  "frames": [
+    {"caption": "On the side, knees bent, heels together"},
+    {
+      "pose": {
+        "hip_l": {"flexion": 38, "abduction": 18, "rotation": 30}
+      },
+      "caption": "Open the knee, keep the heels together"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "names": ["Natarajasana", "Lord of the Dance", "Dancer"],
+  "pose": {
+    "pelvis": 40,
+    "spine": -25,
+    "neck": -15,
+    "hip_r": {"flexion": 42, "abduction": -6},
+    "hip_l": -28,
+    "knee_l": 95,
+    "ankle_l": -30,
+    "shoulder_l": {"flexion": -60, "abduction": 20},
+    "shoulder_r": {"flexion": 130},
+    "hand_l": "grip",
+    "hand_r": "open"
+  },
+  "contacts": {"foot_r": "floor"}
+}

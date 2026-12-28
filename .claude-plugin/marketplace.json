@@ -1,0 +1,12 @@
+{
+  "name": "human-pose",
+  "description": "The human-pose skill: precise drawings of exercises and yoga poses.",
+  "owner": {"name": "human-pose contributors"},
+  "plugins": [
+    {
+      "name": "human-pose",
+      "source": "./",
+      "description": "Draws precise human figures doing gym exercises and yoga poses."
+    }
+  ]
+}

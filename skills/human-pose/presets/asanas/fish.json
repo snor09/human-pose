@@ -1,0 +1,13 @@
+{
+  "names": ["Matsyasana"],
+  "pose": {
+    "pelvis": -57,
+    "spine": -33,
+    "neck": -42,
+    "hip": {"flexion": 35, "abduction": 2},
+    "ankle": -30,
+    "shoulder": {"flexion": -18, "abduction": 10},
+    "elbow": {"flexion": 20, "pronation": 60},
+    "hand": "open"
+  }
+}

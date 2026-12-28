@@ -1,0 +1,12 @@
+{
+  "names": ["Sarvangasana", "Salamba Sarvangasana"],
+  "pose": {
+    "pelvis": -178,
+    "spine": 52,
+    "neck": 45,
+    "hip": 2,
+    "ankle": -30,
+    "shoulder": {"flexion": -50, "abduction": 6},
+    "elbow": {"flexion": 88, "pronation": -30}
+  }
+}

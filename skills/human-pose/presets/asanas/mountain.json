@@ -1,0 +1,10 @@
+{
+  "names": ["Tadasana", "Samasthiti"],
+  "pose": {
+    "shoulder": {"abduction": 10},
+    "elbow": 4,
+    "hip": {"abduction": 2},
+    "hand": "open"
+  },
+  "contacts": {"foot": "floor"}
+}

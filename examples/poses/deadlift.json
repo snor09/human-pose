@@ -1,0 +1,44 @@
+{
+ "body": "female",
+ "views": [
+  "three-quarter",
+  "left"
+ ],
+ "pose": {
+  "pelvis": {
+   "pitch": 64
+  },
+  "spine": {
+   "flexion": 4
+  },
+  "neck": {
+   "flexion": -28
+  },
+  "hip": {
+   "flexion": 76,
+   "abduction": 5,
+   "rotation": 5
+  },
+  "knee": {
+   "flexion": 22
+  },
+  "ankle_l": {
+   "flexion": 9.5,
+   "inversion": 3.8
+  },
+  "ankle_r": {
+   "flexion": 9.5,
+   "inversion": 3.8
+  },
+  "shoulder": {
+   "flexion": 68,
+   "abduction": 4
+  },
+  "elbow": {
+   "flexion": 2,
+   "pronation": 75
+  },
+  "hand": "grip"
+ },
+ "size": 620
+}

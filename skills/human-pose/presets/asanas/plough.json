@@ -1,0 +1,15 @@
+{
+  "names": ["Halasana", "Plow"],
+  "pose": {
+    "pelvis": -206,
+    "spine": 78,
+    "neck": 44,
+    "hip": 93,
+    "ankle": 5,
+    "toes": 50,
+    "shoulder": {"flexion": -45, "abduction": 6},
+    "elbow": {"flexion": 10, "pronation": 60},
+    "hand": "open"
+  },
+  "contacts": {"toes": "floor", "hand": "floor"}
+}

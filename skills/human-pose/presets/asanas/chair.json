@@ -1,0 +1,13 @@
+{
+  "names": ["Utkatasana", "Awkward", "Powerful"],
+  "pose": {
+    "pelvis": 35,
+    "neck": -15,
+    "hip": {"flexion": 95, "abduction": 3},
+    "knee": 80,
+    "ankle": 20,
+    "shoulder": {"flexion": 170, "abduction": 5},
+    "hand": "open"
+  },
+  "contacts": {"foot": "floor"}
+}

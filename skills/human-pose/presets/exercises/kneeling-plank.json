@@ -1,0 +1,32 @@
+{
+  "names": ["Plank on Knees", "Knee Plank"],
+  "views": ["left"],
+  "pose": {
+    "hip": {"abduction": 2},
+    "ankle": -50,
+    "hand": "fist",
+    "elbow": {"flexion": 90, "pronation": 20}
+  },
+  "frames": [
+    {
+      "pose": {
+        "pelvis": 104,
+        "neck": -12,
+        "hip": 104,
+        "knee": 98,
+        "shoulder": {"flexion": 104, "abduction": 3}
+      },
+      "caption": "Forearms and knees on the floor"
+    },
+    {
+      "pose": {
+        "pelvis": 70,
+        "neck": -8,
+        "hip": 0,
+        "knee": 28,
+        "shoulder": {"flexion": 70, "abduction": 3}
+      },
+      "caption": "Bring the hips forward: body in line, abs tight"
+    }
+  ]
+}

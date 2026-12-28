@@ -1,0 +1,8 @@
+{
+  "pose": {
+    "shoulder": {"flexion": 0, "abduction": 8},
+    "elbow": 12,
+    "hip": {"abduction": 5}
+  },
+  "contacts": {"foot": "floor"}
+}

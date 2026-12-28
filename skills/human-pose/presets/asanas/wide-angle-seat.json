@@ -1,0 +1,14 @@
+{
+  "names": ["Upavishta Konasana", "Open Angle", "Dragonfly"],
+  "pose": {
+    "pelvis": 8,
+    "spine": 28,
+    "neck": -10,
+    "hip": {"flexion": 97, "abduction": 46},
+    "ankle": 5,
+    "shoulder": {"flexion": 55, "abduction": 4},
+    "elbow": {"flexion": 20, "pronation": 80},
+    "hand": "open"
+  },
+  "contacts": {"hand": "floor"}
+}

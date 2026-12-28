@@ -1,0 +1,10 @@
+{
+  "pose": {
+    "pelvis": {"pitch": 87.5},
+    "neck": {"flexion": -12, "twist": 55},
+    "shoulder": {"flexion": 0, "abduction": 14},
+    "elbow": {"flexion": 4},
+    "hip": {"abduction": 6},
+    "ankle": -50
+  }
+}

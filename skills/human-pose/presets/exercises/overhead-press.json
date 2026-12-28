@@ -1,0 +1,18 @@
+{
+  "names": ["Military Press", "Shoulder Press", "Barbell Overhead Press", "Strict Press"],
+  "preset": "standing",
+  "props": [{"type": "barbell", "at": "hands"}],
+  "contacts": {"foot": "floor", "hand": "barbell"},
+  "pose": {"hand": "grip", "hip": {"abduction": 5, "rotation": 5}},
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {
+      "pose": {"shoulder": {"flexion": 15, "abduction": 14, "rotation": 14}, "elbow": {"flexion": 150, "pronation": 70}},
+      "caption": "Bar on the upper chest, elbows under it"
+    },
+    {
+      "pose": {"shoulder": {"flexion": 176, "abduction": 10}, "elbow": {"flexion": 4, "pronation": 80}},
+      "caption": "Press overhead, abs and glutes tight"
+    }
+  ]
+}

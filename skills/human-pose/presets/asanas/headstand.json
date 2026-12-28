@@ -1,0 +1,9 @@
+{
+  "names": ["Shirshasana", "Sirsasana", "Salamba Shirshasana", "Yoga Headstand"],
+  "pose": {
+    "pelvis": {"pitch": 180},
+    "shoulder": {"flexion": 156, "abduction": 9, "rotation": -29},
+    "elbow": {"flexion": 124},
+    "ankle": {"flexion": -30}
+  }
+}

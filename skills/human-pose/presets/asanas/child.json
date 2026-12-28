@@ -1,0 +1,13 @@
+{
+  "names": ["Balasana", "Child's"],
+  "pose": {
+    "pelvis": 61,
+    "spine": 57,
+    "neck": -4,
+    "hip": {"flexion": 126, "abduction": 6},
+    "knee": 156,
+    "ankle": -58,
+    "shoulder": {"flexion": 38, "abduction": 14},
+    "elbow": 5
+  }
+}

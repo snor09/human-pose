@@ -1,0 +1,11 @@
+{
+  "names": ["Side Raise", "Dumbbell Lateral Raise", "Lateral Raises", "Side Lateral Raise"],
+  "preset": "standing",
+  "props": [{"type": "dumbbell", "at": "hands"}],
+  "pose": {"hand": "grip"},
+  "views": ["front"],
+  "frames": [
+    {"pose": {"shoulder": {"abduction": 12}, "elbow": 8}, "caption": "Arms at the sides"},
+    {"pose": {"shoulder": {"flexion": 12, "abduction": 85}, "elbow": 10}, "caption": "Raise the arms to shoulder height, elbows soft"}
+  ]
+}

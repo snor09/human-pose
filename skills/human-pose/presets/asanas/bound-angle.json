@@ -1,0 +1,11 @@
+{
+  "names": ["Baddha Konasana", "Bhadrasana", "Cobbler's", "Butterfly"],
+  "pose": {
+    "shoulder": {"flexion": 41, "abduction": 9, "rotation": 2},
+    "elbow": {"flexion": 7},
+    "hip": {"flexion": 125, "abduction": 48, "rotation": 40},
+    "knee": {"flexion": 117},
+    "ankle": {"flexion": 17, "inversion": 42},
+    "hand": "grip"
+  }
+}

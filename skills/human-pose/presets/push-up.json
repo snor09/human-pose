@@ -1,0 +1,12 @@
+{
+  "pose": {
+    "pelvis": {"pitch": 72},
+    "neck": -12,
+    "shoulder": {"flexion": 72, "abduction": 8},
+    "elbow": {"flexion": 3, "pronation": 80},
+    "wrist": -85,
+    "hand": "open",
+    "toes": 68
+  },
+  "contacts": {"toes": "floor", "hand": "floor"}
+}

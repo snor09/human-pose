@@ -1,0 +1,14 @@
+{
+  "names": ["Chaturanga Dandasana", "Chaturanga", "Four-Limbed Staff"],
+  "pose": {
+    "pelvis": 85,
+    "neck": -15,
+    "ankle": 8,
+    "toes": 68,
+    "shoulder": {"flexion": -5, "abduction": 6},
+    "elbow": {"flexion": 98, "pronation": 80},
+    "wrist": -80,
+    "hand": "open"
+  },
+  "contacts": {"toes": "floor", "hand": "floor"}
+}

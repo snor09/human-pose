@@ -1,0 +1,10 @@
+{
+  "names": ["Shavasana", "Savasana", "Corpse"],
+  "pose": {
+    "pelvis": {"pitch": -90},
+    "shoulder": {"flexion": 0, "abduction": 14},
+    "elbow": {"flexion": 6, "pronation": 40},
+    "hip": {"abduction": 6},
+    "ankle": -25
+  }
+}

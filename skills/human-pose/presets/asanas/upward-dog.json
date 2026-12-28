@@ -1,0 +1,15 @@
+{
+  "names": ["Urdhva Mukha Shvanasana", "Upward-Facing Dog"],
+  "pose": {
+    "pelvis": 65,
+    "spine": -35,
+    "neck": -20,
+    "hip": {"flexion": -19.5, "abduction": 3},
+    "ankle": -50,
+    "shoulder": {"flexion": 36, "abduction": 5},
+    "elbow": {"flexion": 10, "pronation": 80},
+    "wrist": -80,
+    "hand": "open"
+  },
+  "contacts": {"hand": "floor"}
+}

@@ -1,0 +1,15 @@
+{
+  "pose": {
+    "pelvis": {"pitch": 4},
+    "hip_l": 84,
+    "knee_l": 86,
+    "hip_r": -16,
+    "knee_r": 74,
+    "ankle_r": 18,
+    "toes_r": 70,
+    "shoulder": {"flexion": 0, "abduction": 42, "rotation": -55},
+    "elbow": 100,
+    "hand": "fist"
+  },
+  "contacts": {"foot_l": "floor", "toes_r": "floor"}
+}

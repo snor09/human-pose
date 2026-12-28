@@ -1,0 +1,14 @@
+{
+  "names": ["Dumbbell Lunges", "Forward Lunge", "Weighted Lunge"],
+  "props": [{"type": "dumbbell", "at": "hands"}],
+  "pose": {"hand": "grip", "shoulder": {"abduction": 10}, "elbow": 6},
+  "views": ["left"],
+  "frames": [
+    {"contacts": {"foot": "floor"}, "caption": "Stand tall, dumbbells at the sides"},
+    {
+      "contacts": {"foot_l": "floor", "toes_r": "floor"},
+      "pose": {"pelvis": 4, "hip_l": 84, "knee_l": 86, "hip_r": -16, "knee_r": 74, "ankle_r": 18, "toes_r": 70, "shoulder": {"flexion": 4}},
+      "caption": "Step forward and lower the back knee, then switch legs"
+    }
+  ]
+}

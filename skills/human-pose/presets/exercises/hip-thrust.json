@@ -1,0 +1,18 @@
+{
+  "names": ["Barbell Hip Thrust"],
+  "on": "bench",
+  "props": [{"type": "bench", "at": [0, -0.42], "size": [1.2, 0.4, 0.3]}, {"type": "barbell", "at": "hands", "plates": 0.2}],
+  "contacts": {"foot": "floor", "hand": "barbell"},
+  "pose": {"hip": {"abduction": 8}, "hand": "grip"},
+  "views": ["left"],
+  "frames": [
+    {
+      "pose": {"pelvis": -45, "neck": 15, "hip": 70, "knee": 100, "shoulder": {"flexion": -24, "abduction": 20}, "elbow": {"flexion": 68, "pronation": 75}},
+      "caption": "Upper back on the bench, bar over the hips"
+    },
+    {
+      "pose": {"pelvis": -90, "neck": 25, "hip": 0, "knee": 90, "shoulder": {"flexion": -24, "abduction": 20}, "elbow": {"flexion": 68, "pronation": 75}},
+      "caption": "Lift the hips until the trunk is level"
+    }
+  ]
+}

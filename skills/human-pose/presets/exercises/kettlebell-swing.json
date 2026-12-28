@@ -1,0 +1,32 @@
+{
+  "names": ["Russian Kettlebell Swing"],
+  "props": [
+    {"type": "kettlebell", "at": "hands"}
+  ],
+  "contacts": {"foot": "floor"},
+  "balance": false,
+  "pose": {"hand": "grip"},
+  "views": ["left"],
+  "frames": [
+    {
+      "pose": {
+        "pelvis": 55,
+        "neck": -25,
+        "hip": {"flexion": 70, "abduction": 24, "rotation": 20},
+        "knee": 32,
+        "ankle": 10,
+        "shoulder": {"flexion": 22, "abduction": -7},
+        "elbow": {"flexion": 4, "pronation": 80}
+      },
+      "caption": "Hinge at the hips"
+    },
+    {
+      "pose": {
+        "hip": {"abduction": 24, "rotation": 20},
+        "shoulder": {"flexion": 85, "abduction": -7},
+        "elbow": {"flexion": 4, "pronation": 80}
+      },
+      "caption": "Snap the hips, arms float up"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "names": ["Deadbug"],
+  "views": ["right"],
+  "pose": {
+    "pelvis": -90,
+    "hip": {"flexion": 90, "abduction": 3},
+    "knee": 90,
+    "shoulder": {"flexion": 90, "abduction": 2},
+    "elbow": 3,
+    "hand": "open"
+  },
+  "frames": [
+    {"caption": "Arms up, hips and knees at 90°"},
+    {
+      "pose": {"shoulder_r": 172, "hip_l": 12, "knee_l": 4},
+      "caption": "Reach out right arm and left leg, then switch sides"
+    }
+  ]
+}

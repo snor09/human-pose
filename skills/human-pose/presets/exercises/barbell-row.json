@@ -1,0 +1,24 @@
+{
+  "names": ["Bent-Over Row", "Bent Over Barbell Row", "Barbell Bent-Over Row"],
+  "props": [{"type": "barbell", "at": "hands", "plates": 0.2}],
+  "contacts": {"foot": "floor", "hand": "barbell"},
+  "pose": {
+    "pelvis": 52,
+    "neck": -20,
+    "hip": {"flexion": 76, "abduction": 5, "rotation": 5},
+    "knee": 34,
+    "ankle": 10,
+    "hand": "grip"
+  },
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {
+      "pose": {"shoulder": {"flexion": 52, "abduction": 14}, "elbow": {"flexion": 4, "pronation": 75}},
+      "caption": "Flat back, arms hanging"
+    },
+    {
+      "pose": {"shoulder": {"flexion": -12, "abduction": 22}, "elbow": {"flexion": 82, "pronation": 75}},
+      "caption": "Pull the bar to the belly, elbows back"
+    }
+  ]
+}

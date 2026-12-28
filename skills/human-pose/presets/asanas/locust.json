@@ -1,0 +1,12 @@
+{
+  "names": ["Shalabhasana", "Salabhasana"],
+  "pose": {
+    "pelvis": 88,
+    "spine": -26,
+    "neck": -20,
+    "hip": {"flexion": -16, "abduction": 3},
+    "ankle": -50,
+    "shoulder": {"flexion": -30, "abduction": 12},
+    "hand": "open"
+  }
+}

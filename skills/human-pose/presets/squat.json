@@ -1,0 +1,14 @@
+{
+  "pose": {
+    "pelvis": {"pitch": 28},
+    "spine": {"flexion": 6},
+    "neck": -22,
+    "hip": {"flexion": 108, "abduction": 17, "rotation": 14},
+    "knee": 106,
+    "ankle": 25,
+    "shoulder": {"flexion": 112, "abduction": 6},
+    "elbow": 8,
+    "hand": "open"
+  },
+  "contacts": {"foot": "floor"}
+}

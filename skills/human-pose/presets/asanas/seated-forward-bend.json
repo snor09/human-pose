@@ -1,0 +1,12 @@
+{
+  "names": ["Paschimottanasana"],
+  "pose": {
+    "pelvis": 10,
+    "spine": 76,
+    "neck": 15,
+    "hip": {"flexion": 99, "abduction": 1},
+    "ankle": 5,
+    "shoulder": {"flexion": 160, "abduction": 2},
+    "hand": "open"
+  }
+}

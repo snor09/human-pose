@@ -1,0 +1,27 @@
+{
+ "body": "female",
+ "views": [
+  "front",
+  "left"
+ ],
+ "pose": {
+  "hip": {
+   "abduction": 5
+  },
+  "ankle": {
+   "inversion": 5
+  },
+  "shoulder": {
+   "flexion": 172,
+   "abduction": 12
+  },
+  "elbow": {
+   "flexion": 6
+  },
+  "hand": "open",
+  "neck": {
+   "flexion": -6
+  }
+ },
+ "size": 620
+}

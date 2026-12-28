@@ -1,0 +1,32 @@
+{
+  "names": ["Hip Bridge"],
+  "views": ["right"],
+  "contacts": {"foot": "floor"},
+  "pose": {
+    "hip": {"abduction": 4},
+    "hand": "open"
+  },
+  "frames": [
+    {
+      "pose": {
+        "pelvis": -90,
+        "hip": 58,
+        "knee": 122,
+        "shoulder": {"flexion": -10, "abduction": 10},
+        "elbow": {"flexion": 6, "pronation": 60}
+      },
+      "caption": "Back on the floor, feet close to the hips"
+    },
+    {
+      "pose": {
+        "pelvis": -114,
+        "neck": 24,
+        "hip": 0,
+        "knee": 112,
+        "shoulder": {"flexion": -35, "abduction": 10},
+        "elbow": {"flexion": 4, "pronation": 60}
+      },
+      "caption": "Lift the hips: shoulders, hips and knees in line"
+    }
+  ]
+}

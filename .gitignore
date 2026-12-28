@@ -1,0 +1,6 @@
+.work/
+__pycache__/
+*.pyc
+# local working material, not published
+test-da-riprodurre/
+examples/style-*

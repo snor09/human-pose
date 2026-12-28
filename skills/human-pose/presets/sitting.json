@@ -1,0 +1,22 @@
+{
+ "pose": {
+  "hip": {
+   "flexion": 90,
+   "abduction": 6
+  },
+  "knee": 90,
+  "shoulder": {
+   "flexion": 20,
+   "abduction": 4,
+   "rotation": -15
+  },
+  "elbow": {
+   "flexion": 55,
+   "pronation": 70
+  }
+ },
+ "contacts": {
+  "foot": "floor"
+ },
+ "balance": false
+}

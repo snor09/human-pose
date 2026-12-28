@@ -1,0 +1,13 @@
+{
+  "names": ["Vrikshasana", "Vrksasana"],
+  "pose": {
+    "shoulder": {"flexion": 139, "abduction": -5, "rotation": -12},
+    "elbow": {"flexion": 78},
+    "hip_l": {"flexion": 42, "abduction": 47, "rotation": 47},
+    "hip_r": {"abduction": -7},
+    "knee_l": {"flexion": 111},
+    "ankle_l": {"flexion": -1, "inversion": -3},
+    "hand": "open"
+  },
+  "contacts": {"foot_r": "floor"}
+}

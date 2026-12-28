@@ -1,0 +1,29 @@
+{
+  "names": ["Back Squat", "Barbell Back Squat"],
+  "props": [
+    {"type": "barbell", "at": "back", "grip": 0.75}
+  ],
+  "contacts": {"hand": "barbell"},
+  "views": ["three-quarter", "left"],
+  "pose": {"hand": "grip"},
+  "frames": [
+    {
+      "preset": "standing",
+      "pose": {
+        "hip": {"abduction": 12, "rotation": 12},
+        "shoulder": {"flexion": -20, "abduction": 45, "rotation": 60},
+        "elbow": 120
+      },
+      "caption": "Stand tall, bar on the upper back"
+    },
+    {
+      "preset": "squat",
+      "pose": {
+        "shoulder": {"flexion": -20, "abduction": 45, "rotation": 60},
+        "elbow": 120,
+        "pelvis": 38
+      },
+      "caption": "Sit back and down, heels on the floor"
+    }
+  ]
+}

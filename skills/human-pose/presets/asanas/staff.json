@@ -1,0 +1,12 @@
+{
+  "names": ["Dandasana"],
+  "pose": {
+    "hip": {"flexion": 89, "abduction": 1},
+    "ankle": 10,
+    "shoulder": {"flexion": 8, "abduction": 8},
+    "elbow": {"flexion": 10, "pronation": 80},
+    "wrist": -70,
+    "hand": "open"
+  },
+  "contacts": {"hand": "floor"}
+}

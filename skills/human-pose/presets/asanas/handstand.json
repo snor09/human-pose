@@ -1,0 +1,12 @@
+{
+  "names": ["Adho Mukha Vrikshasana", "Adho Mukha Vrksasana", "Downward-Facing Tree"],
+  "pose": {
+    "pelvis": 180,
+    "neck": -15,
+    "ankle": -35,
+    "shoulder": {"flexion": 178, "abduction": 4},
+    "elbow": {"pronation": 80},
+    "wrist": -87,
+    "hand": "open"
+  }
+}

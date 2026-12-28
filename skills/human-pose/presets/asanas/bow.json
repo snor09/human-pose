@@ -1,0 +1,13 @@
+{
+  "names": ["Dhanurasana"],
+  "pose": {
+    "pelvis": 88,
+    "spine": -34,
+    "neck": -25,
+    "hip": {"flexion": -28, "abduction": 8},
+    "knee": 95,
+    "ankle": -20,
+    "shoulder": {"flexion": -55, "abduction": 10},
+    "hand": "grip"
+  }
+}

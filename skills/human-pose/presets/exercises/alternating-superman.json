@@ -1,0 +1,26 @@
+{
+  "names": ["Superman", "Swimmer"],
+  "views": ["left"],
+  "pose": {
+    "pelvis": 88,
+    "neck": -6,
+    "ankle": -50,
+    "hip": {"abduction": 4},
+    "shoulder": {"flexion": 174, "abduction": 8},
+    "elbow": {"flexion": 4, "pronation": 60},
+    "hand": "open"
+  },
+  "frames": [
+    {"caption": "Face down, arms stretched out"},
+    {
+      "pose": {
+        "spine": -10,
+        "neck": -10,
+        "shoulder_l": {"flexion": 154},
+        "shoulder_r": {"flexion": 180},
+        "hip_l": -18
+      },
+      "caption": "Lift right arm and left leg, then switch sides"
+    }
+  ]
+}

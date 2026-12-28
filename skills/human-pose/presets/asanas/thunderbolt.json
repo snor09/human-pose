@@ -1,0 +1,11 @@
+{
+  "names": ["Vajrasana", "Kneeling"],
+  "pose": {
+    "pelvis": 3,
+    "hip": {"flexion": 70, "abduction": 4},
+    "knee": 156,
+    "ankle": -58,
+    "shoulder": {"flexion": 17, "abduction": 4, "rotation": -15},
+    "elbow": {"flexion": 46, "pronation": 70}
+  }
+}

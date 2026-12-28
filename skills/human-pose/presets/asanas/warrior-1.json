@@ -1,0 +1,12 @@
+{
+  "names": ["Virabhadrasana I", "Virabhadrasana 1", "Warrior I"],
+  "pose": {
+    "shoulder": {"flexion": 172, "abduction": 4},
+    "hip_l": {"flexion": 45},
+    "hip_r": {"flexion": -27, "abduction": 6, "rotation": 45},
+    "knee_l": {"flexion": 45},
+    "knee_r": {"flexion": 10},
+    "hand": "open"
+  },
+  "contacts": {"foot": "floor"}
+}

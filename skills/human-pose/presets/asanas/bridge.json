@@ -1,0 +1,14 @@
+{
+  "names": ["Setu Bandha Sarvangasana", "Setu Bandhasana"],
+  "pose": {
+    "pelvis": -112,
+    "spine": -22,
+    "neck": 44,
+    "hip": {"flexion": -14, "abduction": 4},
+    "knee": 98,
+    "shoulder": {"flexion": -50, "abduction": 8},
+    "elbow": {"flexion": 25, "pronation": 60},
+    "hand": "open"
+  },
+  "contacts": {"foot": "floor", "hand": "floor"}
+}

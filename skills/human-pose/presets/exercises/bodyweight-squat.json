@@ -1,0 +1,8 @@
+{
+  "names": ["Air Squat"],
+  "views": ["left"],
+  "frames": [
+    {"preset": "standing", "caption": "Stand with the feet shoulder-width apart"},
+    {"preset": "squat", "caption": "Hips back, heels on the floor"}
+  ]
+}

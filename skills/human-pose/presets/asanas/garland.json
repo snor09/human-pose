@@ -1,0 +1,15 @@
+{
+  "names": ["Malasana", "Yogi Squat", "Deep Squat"],
+  "pose": {
+    "pelvis": {"pitch": 22},
+    "spine": {"flexion": 8},
+    "neck": {"flexion": -10},
+    "shoulder": {"flexion": 46, "abduction": -6, "rotation": -17},
+    "elbow": {"flexion": 117},
+    "hip": {"flexion": 127, "abduction": 39, "rotation": -7},
+    "knee": {"flexion": 130},
+    "ankle": {"flexion": 25, "inversion": 12},
+    "hand": "open"
+  },
+  "contacts": {"foot": "floor"}
+}

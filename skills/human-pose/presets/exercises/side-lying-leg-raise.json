@@ -1,0 +1,24 @@
+{
+  "names": ["Side Leg Raise", "Side-Lying Hip Abduction"],
+  "views": ["three-quarter"],
+  "balance": false,
+  "contacts": {"hand_l": "floor"},
+  "pose": {
+    "pelvis": {"roll": -90},
+    "shoulder_r": {"flexion": 172, "abduction": -2},
+    "elbow_r": 110,
+    "shoulder_l": {"flexion": 39, "abduction": 0},
+    "elbow_l": 95,
+    "hip_r": 15,
+    "knee_r": 25
+  },
+  "frames": [
+    {"caption": "On the side, top leg straight"},
+    {
+      "pose": {
+        "hip_l": {"abduction": 38}
+      },
+      "caption": "Lift the straight leg, keep the hips still"
+    }
+  ]
+}

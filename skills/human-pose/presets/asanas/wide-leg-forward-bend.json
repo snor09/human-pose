@@ -1,0 +1,12 @@
+{
+  "names": ["Prasarita Padottanasana", "Wide Stance Forward Bend"],
+  "pose": {
+    "pelvis": 95,
+    "spine": 45,
+    "neck": 15,
+    "hip": {"flexion": 97, "abduction": 28},
+    "shoulder": {"flexion": 140, "abduction": 2},
+    "hand": "open"
+  },
+  "contacts": {"foot": "floor", "hand": "floor"}
+}

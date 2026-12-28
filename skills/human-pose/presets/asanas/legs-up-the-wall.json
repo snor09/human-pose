@@ -1,0 +1,16 @@
+{
+  "names": ["Viparita Karani"],
+  "pose": {
+    "pelvis": {"pitch": -90, "turn": 180},
+    "hip": {"flexion": 89, "abduction": 2},
+    "shoulder": {"abduction": 60},
+    "elbow": {"flexion": 6, "pronation": -50}
+  },
+  "props": [
+    {
+      "type": "wall",
+      "at": [0, -0.19],
+      "size": [1.2, 1.3, 0.1]
+    }
+  ]
+}

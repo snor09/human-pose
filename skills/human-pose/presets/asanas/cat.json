@@ -1,0 +1,16 @@
+{
+  "names": ["Bidalasana", "Marjariasana", "Marjaryasana"],
+  "pose": {
+    "pelvis": 40,
+    "spine": 55,
+    "neck": 42,
+    "hip": {"flexion": 40, "abduction": 2},
+    "knee": 97,
+    "ankle": -58,
+    "shoulder": {"flexion": 98, "abduction": 2},
+    "elbow": {"flexion": 8, "pronation": 80},
+    "wrist": -80,
+    "hand": "open"
+  },
+  "contacts": {"hand": "floor"}
+}

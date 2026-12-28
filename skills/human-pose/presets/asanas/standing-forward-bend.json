@@ -1,0 +1,13 @@
+{
+  "names": ["Uttanasana", "Padahastasana"],
+  "pose": {
+    "pelvis": 92,
+    "spine": 72,
+    "neck": 15,
+    "hip": 98,
+    "shoulder": {"flexion": 145, "abduction": 2},
+    "elbow": {"flexion": 40, "pronation": 60},
+    "hand": "open"
+  },
+  "contacts": {"foot": "floor", "hand": "floor"}
+}

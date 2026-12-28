@@ -1,0 +1,18 @@
+{
+  "names": ["Crunches", "Abdominal Crunch", "Ab Crunch"],
+  "contacts": {"foot": "floor"},
+  "pose": {
+    "pelvis": -90,
+    "hip": {"flexion": 50, "abduction": 4},
+    "knee": 100,
+    "shoulder": {"flexion": 105, "abduction": 30, "rotation": -37},
+    "elbow": {"flexion": 150, "pronation": 15},
+    "wrist": -28,
+    "hand": "open"
+  },
+  "views": ["left"],
+  "frames": [
+    {"caption": "Back on the floor, hands at the head"},
+    {"pose": {"pelvis": -116, "hip": 24, "spine": 44, "neck": 10}, "caption": "Curl the shoulders off the floor, lower back down"}
+  ]
+}

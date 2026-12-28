@@ -1,0 +1,11 @@
+{
+  "names": ["Chair Stand", "Chair Rise"],
+  "props": [
+    {"type": "chair"}
+  ],
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {"preset": "sitting", "on": "chair", "caption": "Sit upright"},
+    {"preset": "standing", "caption": "Stand up without using the hands"}
+  ]
+}

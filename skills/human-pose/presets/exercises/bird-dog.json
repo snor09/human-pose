@@ -1,0 +1,33 @@
+{
+  "names": ["Quadruped Arm and Leg Raise"],
+  "views": ["left"],
+  "pose": {
+    "pelvis": 81,
+    "neck": -6,
+    "hip": {"flexion": 81, "abduction": 2},
+    "knee": 97,
+    "ankle": -55,
+    "shoulder": {"flexion": 81, "abduction": 3},
+    "elbow": {"flexion": 6, "pronation": 80},
+    "wrist": -80,
+    "hand": "open"
+  },
+  "frames": [
+    {
+      "contacts": {"hand": "floor"},
+      "caption": "Hands under shoulders, knees under hips"
+    },
+    {
+      "contacts": {"hand_l": "floor"},
+      "pose": {
+        "shoulder_r": 172,
+        "elbow_r": {"flexion": 3, "pronation": 0},
+        "wrist_r": 0,
+        "hip_l": -11,
+        "knee_l": 3,
+        "ankle_l": -10
+      },
+      "caption": "Reach out right arm and left leg, then switch sides"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "names": ["Anjaneyasana", "Crescent Moon", "Low Lunge"],
+  "pose": {
+    "spine": -15,
+    "neck": -10,
+    "hip_l": 95,
+    "knee_l": 95,
+    "hip_r": -25,
+    "knee_r": 65,
+    "ankle_r": -50,
+    "shoulder": {"flexion": 175, "abduction": 4},
+    "hand": "open"
+  },
+  "contacts": {"foot_l": "floor"}
+}
