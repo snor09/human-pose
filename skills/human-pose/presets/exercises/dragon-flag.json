@@ -1,0 +1,21 @@
+{
+  "names": ["Dragon Flags", "Bench Dragon Flag"],
+  "on": "bench",
+  "balance": false,
+  "views": ["three-quarter", "left"],
+  "pose": {"hand": "grip", "ankle": -40, "shoulder": {"flexion": 155, "abduction": 25}, "elbow": 110},
+  "frames": [
+    {
+      "props": [{"type": "bench", "at": [0, -0.24], "size": [0.3, 0.45, 1.2]}],
+      "contacts": {"hand_l": [0.1, 0.44, -0.94], "hand_r": [-0.1, 0.44, -0.94]},
+      "pose": {"pelvis": -145, "spine": 25, "neck": 30},
+      "caption": "Hold the end of the bench, body straight, weight on the upper back"
+    },
+    {
+      "props": [{"type": "bench", "at": [0, -0.36], "size": [0.3, 0.45, 1.2]}],
+      "contacts": {"hand_l": [0.1, 0.44, -1.06], "hand_r": [-0.1, 0.44, -1.06]},
+      "pose": {"pelvis": -106, "spine": 4, "neck": 12},
+      "caption": "Lower the straight body slowly without bending the hips"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "names": ["Frog Stands", "Crow Stand", "Bent-Arm Frog Stand"],
+  "views": ["three-quarter", "left"],
+  "pose": {"hand": "open"},
+  "frames": [
+    {
+      "contacts": {"toes": "floor", "hand": "floor"},
+      "pose": {
+        "pelvis": 54,
+        "spine": 45,
+        "neck": -12,
+        "hip": {"flexion": 126, "abduction": 34, "rotation": -15},
+        "knee": 125,
+        "ankle": -7,
+        "toes": 50,
+        "shoulder": {"flexion": 63, "abduction": 11, "rotation": -16},
+        "elbow": {"flexion": 51, "pronation": 66},
+        "wrist": -78
+      },
+      "caption": "Hands on the floor, knees against the upper arms"
+    },
+    {
+      "pose": {
+        "pelvis": 109,
+        "spine": 45,
+        "neck": -18,
+        "hip": {"flexion": 122, "abduction": 25, "rotation": -19},
+        "knee": 122,
+        "ankle": -20,
+        "shoulder": {"flexion": 86, "abduction": 6, "rotation": -2},
+        "elbow": {"flexion": 70, "pronation": 78},
+        "wrist": -88
+      },
+      "caption": "Lean forward until the feet lift and hold"
+    }
+  ]
+}

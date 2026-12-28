@@ -1,0 +1,19 @@
+{
+  "names": ["Back Levers", "Tuck Back Lever", "Back Lever Hold"],
+  "ground": false,
+  "balance": false,
+  "props": [{"type": "barbell", "at": [0, 1.8, 0], "grip": 0.5, "plates": 0}],
+  "contacts": {"hand": "barbell"},
+  "views": ["three-quarter", "left"],
+  "pose": {
+    "hand": "grip",
+    "neck": -10,
+    "shoulder": {"flexion": -48, "abduction": 6},
+    "elbow": {"flexion": 2, "pronation": 60},
+    "ankle": -40
+  },
+  "frames": [
+    {"pose": {"pelvis": 90, "hip": 112, "knee": 125}, "caption": "Tuck: arms straight behind you, back level"},
+    {"pose": {"pelvis": 90}, "caption": "Full back lever: legs straight, body level"}
+  ]
+}

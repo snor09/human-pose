@@ -1,0 +1,30 @@
+{
+  "names": ["Handstand Push-Up", "Handstand Push-Ups", "Wall Handstand Push-Ups"],
+  "balance": false,
+  "props": [{"type": "wall", "at": [0, 0.22]}],
+  "views": ["three-quarter-back", "left"],
+  "pose": {"hand": "open", "ankle": -10},
+  "frames": [
+    {
+      "pose": {
+        "pelvis": 186,
+        "neck": -15,
+        "shoulder": {"flexion": 174, "abduction": 4},
+        "elbow": {"pronation": 88},
+        "wrist": -87
+      },
+      "caption": "Handstand, heels on the wall, arms straight"
+    },
+    {
+      "contacts": {"hand": "floor"},
+      "pose": {
+        "pelvis": 186,
+        "neck": -20,
+        "shoulder": {"flexion": 115, "abduction": 60},
+        "elbow": {"flexion": 100, "pronation": 40},
+        "wrist": -80
+      },
+      "caption": "Lower the head to the floor, then push up"
+    }
+  ]
+}

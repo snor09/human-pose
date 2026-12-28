@@ -1,0 +1,22 @@
+{
+  "names": ["Front Levers", "Tuck Front Lever", "Front Lever Hold"],
+  "ground": false,
+  "balance": false,
+  "props": [{"type": "barbell", "at": [0, 1.8, 0], "grip": 0.5, "plates": 0}],
+  "contacts": {"hand": "barbell"},
+  "views": ["three-quarter", "left"],
+  "pose": {
+    "hand": "grip",
+    "neck": 5,
+    "shoulder": {"flexion": 48, "abduction": 4},
+    "elbow": {"flexion": 2, "pronation": 80},
+    "ankle": -40
+  },
+  "frames": [
+    {
+      "pose": {"pelvis": -90, "hip": 112, "knee": 125},
+      "caption": "Tuck: arms straight, back level, knees to the chest"
+    },
+    {"pose": {"pelvis": -90}, "caption": "Full front lever: legs straight, body level"}
+  ]
+}

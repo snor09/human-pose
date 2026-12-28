@@ -1,0 +1,20 @@
+{
+  "names": ["Reverse Hyperextensions", "Reverse Hyper", "Reverse Hypers"],
+  "on": "bench",
+  "balance": false,
+  "props": [{"type": "bench", "at": [0, 0.7], "size": [0.3, 1.0, 1.1]}],
+  "contacts": {"hand_l": [0.22, 0.94, 0.7], "hand_r": [-0.22, 0.94, 0.7]},
+  "views": ["three-quarter", "left"],
+  "pose": {
+    "hand": "grip",
+    "ankle": -30,
+    "neck": -8,
+    "pelvis": 88,
+    "shoulder": {"flexion": 60, "abduction": 80},
+    "elbow": 100
+  },
+  "frames": [
+    {"pose": {"hip": 80, "knee": 5}, "caption": "Chest on a high bench, hips at the edge, legs hanging"},
+    {"pose": {"hip": -3}, "caption": "Raise the straight legs in line with the body"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "names": ["Full Planche", "Tuck Planche", "Parallel Bar Planche"],
+  "ground": false,
+  "balance": false,
+  "props": [
+    {"type": "barbell", "name": "bar_l", "at": [0.23, 0.35, 0], "turn": 90, "grip": 0.01, "plates": 0},
+    {"type": "barbell", "name": "bar_r", "at": [-0.23, 0.35, 0], "turn": -90, "grip": 0.01, "plates": 0}
+  ],
+  "contacts": {"hand_l": "bar_l", "hand_r": "bar_r"},
+  "views": ["three-quarter", "left"],
+  "pose": {"hand": "grip", "neck": -20, "shoulder": {"flexion": 48, "abduction": 8}, "elbow": 2, "ankle": -40},
+  "frames": [
+    {
+      "pose": {"pelvis": 88, "spine": 15, "hip": 120, "knee": 125},
+      "caption": "Tuck: arms straight, lean forward, knees to the chest"
+    },
+    {"pose": {"pelvis": 89}, "caption": "Full planche: legs straight, body level"}
+  ]
+}
