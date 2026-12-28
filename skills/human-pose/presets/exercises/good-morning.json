@@ -1,0 +1,19 @@
+{
+  "names": ["Good Mornings", "Bodyweight Good Morning"],
+  "views": ["left"],
+  "contacts": {"foot": "floor"},
+  "pose": {
+    "shoulder": {"flexion": 105, "abduction": 30, "rotation": -37},
+    "elbow": {"flexion": 150, "pronation": 15},
+    "wrist": -28,
+    "hand": "open",
+    "hip": {"abduction": 5}
+  },
+  "frames": [
+    {"caption": "Stand tall, hands at the head"},
+    {
+      "pose": {"pelvis": 70, "neck": -15, "hip": {"flexion": 84, "abduction": 5}, "knee": 18},
+      "caption": "Hinge at the hips, back flat"
+    }
+  ]
+}

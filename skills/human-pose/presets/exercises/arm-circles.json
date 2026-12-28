@@ -1,0 +1,12 @@
+{
+  "names": ["Arm Circle", "Straight-Arm Circles", "Large Arm Circles"],
+  "views": ["three-quarter"],
+  "contacts": {"foot": "floor"},
+  "pose": {"hip": {"abduction": 5}, "elbow": 2, "hand": "open"},
+  "frames": [
+    {"pose": {"shoulder": {"abduction": 8}}, "caption": "Arms at the sides"},
+    {"pose": {"shoulder": {"flexion": 90, "abduction": 4}}, "caption": "Forward"},
+    {"pose": {"shoulder": {"flexion": 174, "abduction": 6}}, "caption": "Overhead"},
+    {"pose": {"shoulder": {"flexion": -15, "abduction": 88}}, "caption": "Out to the sides and down"}
+  ]
+}

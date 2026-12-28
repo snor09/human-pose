@@ -201,7 +201,7 @@ class Examples(unittest.TestCase):
 class Exercises(unittest.TestCase):
     def test_every_exercise_is_clean_on_both_bodies(self):
         jobs = [(p.stem, body) for p in (PRESETS / "exercises").glob("*.json") for body in ("male", "female")]
-        self.assertGreaterEqual(len(jobs), 100)
+        self.assertGreaterEqual(len(jobs), 114)
         with ProcessPoolExecutor() as pool:
             for job, found in zip(jobs, pool.map(exercise_report, jobs)):
                 with self.subTest(job):

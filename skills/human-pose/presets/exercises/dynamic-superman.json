@@ -1,0 +1,27 @@
+{
+  "names": ["Superman", "Supermans", "Superman Raise", "Superman Lift"],
+  "views": ["left"],
+  "pose": {
+    "pelvis": 88,
+    "neck": -6,
+    "ankle": -50,
+    "hip": {"abduction": 4},
+    "shoulder": {"flexion": 174, "abduction": 8},
+    "elbow": {"flexion": 4, "pronation": 60},
+    "hand": "open"
+  },
+  "frames": [
+    {"caption": "Face down, arms stretched out"},
+    {
+      "pose": {
+        "spine": -18,
+        "neck": -10,
+        "shoulder_l": {"flexion": 176},
+        "shoulder_r": {"flexion": 176},
+        "hip_l": -18,
+        "hip_r": -18
+      },
+      "caption": "Lift arms, chest and legs, then lower"
+    }
+  ]
+}

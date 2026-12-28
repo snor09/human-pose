@@ -1,0 +1,41 @@
+{
+  "names": ["Walkouts", "Hand Walkout", "Plank Walkout"],
+  "views": ["left"],
+  "balance": false,
+  "pose": {"hand": "open", "elbow": {"flexion": 3, "pronation": 80}},
+  "frames": [
+    {
+      "contacts": {"foot": "floor", "hand": "floor"},
+      "pose": {
+        "pelvis": 106,
+        "spine": 48,
+        "neck": 15,
+        "hip": {"flexion": 112, "abduction": 4},
+        "knee": 28,
+        "ankle": 12,
+        "shoulder": {"flexion": 150, "abduction": 4},
+        "wrist": -70
+      },
+      "caption": "Hands on the floor"
+    },
+    {
+      "contacts": {"toes": "floor"},
+      "pose": {
+        "pelvis": 134,
+        "neck": -5,
+        "hip": {"flexion": 100, "abduction": 3},
+        "knee": 3,
+        "ankle": -20,
+        "toes": 60,
+        "shoulder": {"flexion": 172, "abduction": 8},
+        "wrist": -60
+      },
+      "caption": "Walk the hands forward"
+    },
+    {
+      "contacts": {"toes": "floor", "hand": "floor"},
+      "pose": {"pelvis": 72, "neck": -12, "toes": 68, "shoulder": {"flexion": 65, "abduction": 14}, "wrist": -85},
+      "caption": "Reach a plank, then walk back"
+    }
+  ]
+}

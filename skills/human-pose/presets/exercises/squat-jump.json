@@ -1,0 +1,18 @@
+{
+  "names": ["Squat Jumps", "Jump Squat", "Jump Squats"],
+  "views": ["left"],
+  "balance": false,
+  "frames": [
+    {
+      "preset": "squat",
+      "pose": {"shoulder": {"flexion": -30, "abduction": 8}},
+      "caption": "Sit into a squat, arms back"
+    },
+    {
+      "ground": false,
+      "contacts": {"hand_l": [0.2, 2.4, 0], "hand_r": [-0.2, 2.4, 0]},
+      "pose": {"shoulder": {"flexion": 172, "abduction": 6}, "elbow": 6, "ankle": -45, "hip": {"abduction": 4}},
+      "caption": "Jump up, then land softly"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "names": ["Walking Lunges", "Bodyweight Walking Lunge"],
+  "views": ["left"],
+  "balance": false,
+  "pose": {"shoulder": {"flexion": 0, "abduction": 42, "rotation": -55}, "elbow": 100, "hand": "fist"},
+  "frames": [
+    {
+      "contacts": {"foot_l": "floor", "toes_r": "floor"},
+      "pose": {"pelvis": 4, "hip_l": 84, "knee_l": 86, "hip_r": -16, "knee_r": 74, "ankle_r": 18, "toes_r": 70},
+      "caption": "Step forward, back knee towards the floor"
+    },
+    {
+      "contacts": {"foot_l": "floor"},
+      "pose": {"hip_l": 6, "knee_l": 10, "ankle_l": 4, "hip_r": 48, "knee_r": 78},
+      "caption": "Rise and bring the other leg forward"
+    },
+    {
+      "contacts": {"foot_r": "floor", "toes_l": "floor"},
+      "pose": {"pelvis": 4, "hip_r": 84, "knee_r": 86, "hip_l": -16, "knee_l": 74, "ankle_l": 18, "toes_l": 70},
+      "caption": "Lower on the other side and carry on"
+    }
+  ]
+}

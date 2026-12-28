@@ -2,13 +2,13 @@
 
 An [Agent Skill](https://agentskills.io) that draws people doing exercises and yoga poses, with correct proportions and clearly readable hands and feet.
 
-![The 50 exercises that come with the skill](examples/exercises.png)
+![The 57 exercises that come with the skill](examples/exercises.png)
 
 Language models draw poor bodies when they write SVG by hand: limbs change length and joints bend the wrong way. Here the model only describes the pose, as joint angles and contact points. A Python script then builds a 3D body, puts hands and feet where they belong, draws it from any side and warns about anything a real body could not do.
 
 ## What it does
 
-- **50 gym and mobility exercises** drawn step by step, **37 yoga poses** and 10 basic positions, all ready to use by name.
+- **57 gym and mobility exercises** drawn step by step, **37 yoga poses** and 10 basic positions, all ready to use by name.
 - **New poses**, built from joint angles or by changing an existing one.
 - **Male and female figures** of any height, seen from eight views.
 - **Equipment:** barbell, dumbbells, kettlebell, bench, box, chair, table and wall.

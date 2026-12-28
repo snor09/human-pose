@@ -1,0 +1,17 @@
+{
+  "names": ["Jumping Jacks", "Side-Straddle Hop"],
+  "views": ["front"],
+  "balance": false,
+  "contacts": {"foot": "floor"},
+  "frames": [
+    {
+      "pose": {"shoulder": {"abduction": 8}, "elbow": 8, "hip": {"abduction": 1}},
+      "caption": "Feet together, arms at the sides"
+    },
+    {
+      "contacts": {"foot_l": [0.4, 0, -0.05], "foot_r": [-0.4, 0, -0.05]},
+      "pose": {"shoulder": {"abduction": 158}, "elbow": 14, "hip": {"abduction": 24}, "hand": "open"},
+      "caption": "Jump: feet wide, arms overhead"
+    }
+  ]
+}
