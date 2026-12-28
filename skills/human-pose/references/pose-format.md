@@ -73,7 +73,7 @@ All take `turn` in degrees; furniture takes `size`. A 20 kg plate has a radius o
 
 Two ways to hold a bar: let it follow the hands (`"at": "hands"`), or place the bar and add `"contacts": {"hand": "barbell"}` so that the hands go to it. Use the second when the bar's position matters: on the floor, on the back, above the chest.
 
-For a pull-up bar, use a barbell with `"plates": 0` at a fixed point and `"ground": false`, as in `presets/exercises/pull-up.json`.
+For a pull-up bar, use a barbell with `"plates": 0` at a fixed point and `"ground": false`, as in `presets/exercises/pull-up.json`. For parallel bars use two of them, one per hand, as in `presets/exercises/dip.json`.
 
 ## Frames
 

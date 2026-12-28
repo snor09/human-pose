@@ -1,0 +1,21 @@
+{
+  "names": ["Hanging Leg Raises", "Leg Raise"],
+  "ground": false,
+  "balance": false,
+  "props": [{"type": "barbell", "at": [0, 2.4, 0], "grip": 0.5, "plates": 0}],
+  "contacts": {"hand": "barbell"},
+  "pose": {
+    "hand": "grip",
+    "ankle": -30,
+    "shoulder": {"flexion": 172, "abduction": 10},
+    "elbow": {"flexion": 5, "pronation": 80}
+  },
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {"caption": "Hang with the arms straight, legs together"},
+    {
+      "pose": {"pelvis": -18, "spine": 14, "neck": 8, "hip": 98},
+      "caption": "Raise the straight legs without swinging"
+    }
+  ]
+}

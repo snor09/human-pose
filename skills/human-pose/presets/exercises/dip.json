@@ -1,0 +1,22 @@
+{
+  "names": ["Dips", "Parallel Bar Dip", "Parallel Bar Dips", "Chest Dip"],
+  "ground": false,
+  "balance": false,
+  "props": [
+    {"type": "barbell", "name": "bar_l", "at": [0.27, 0.95, 0], "turn": 90, "grip": 0.01, "plates": 0},
+    {"type": "barbell", "name": "bar_r", "at": [-0.27, 0.95, 0], "turn": -90, "grip": 0.01, "plates": 0}
+  ],
+  "contacts": {"hand_l": "bar_l", "hand_r": "bar_r"},
+  "pose": {"hand": "grip", "ankle": -30},
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {
+      "pose": {"pelvis": 5, "knee": 70, "shoulder": {"flexion": 5, "abduction": 14}, "elbow": 5},
+      "caption": "Arms straight, shoulders down"
+    },
+    {
+      "pose": {"pelvis": 22, "neck": -10, "hip": 15, "knee": 80, "shoulder": {"flexion": -45, "abduction": 18}, "elbow": 95},
+      "caption": "Lower until the elbows are at 90 degrees, then push up"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "names": ["Bulgarian Split Squat", "Bulgarian Split Squats", "Rear Foot Elevated Split Squat"],
+  "props": [{"type": "bench", "at": [0, -0.66], "turn": 90, "size": [0.35, 0.4, 1.1]}],
+  "contacts": {"foot_l": "floor", "toes_r": [-0.09, 0.475, -0.6]},
+  "balance": false,
+  "pose": {"shoulder": {"flexion": 4, "abduction": 10}, "elbow": 10},
+  "views": ["left"],
+  "frames": [
+    {
+      "pose": {"pelvis": 4, "hip_l": 18, "knee_l": 14, "hip_r": -4, "knee_r": 88, "ankle_r": -50},
+      "caption": "One foot forward, the top of the other on the bench"
+    },
+    {
+      "pose": {"pelvis": 14, "hip_l": 100, "knee_l": 92, "hip_r": -4, "knee_r": 110, "ankle_r": -40},
+      "caption": "Lower the back knee straight down, then switch legs"
+    }
+  ]
+}

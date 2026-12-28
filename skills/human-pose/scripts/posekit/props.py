@@ -1,7 +1,7 @@
 """Props: furniture and weights, made of the same solids as the body. Sizes are in metres."""
 from math import cos, pi, sin
 
-from .contacts import grip_point
+from .contacts import grip_point, numbers
 from .skeleton import SHOULDER_Y, THORAX_Y, PoseError
 from .solids import BOX, Solid
 from .vec import add, apply, cross, dot, mul, ry, sub, unit
@@ -12,11 +12,6 @@ FURNITURE = {"chair": (.42, .45, .42), "bench": (.30, .45, 1.20), "box": (.50, .
 WEIGHTS = {"barbell": ("back", "hands"), "dumbbell": ("hand_l", "hand_r", "hands"),
            "kettlebell": ("hand_l", "hand_r", "hands")}          # what they can be attached to
 KEYS = {"type", "name", "at", "turn", "size", "grip", "plates"}
-
-
-def _numbers(value, count):
-    return isinstance(value, list) and len(value) == count and all(
-        isinstance(v, (int, float)) and not isinstance(v, bool) for v in value)
 
 
 def normalise_props(props):
@@ -38,9 +33,9 @@ def normalise_props(props):
             raise PoseError(f"{name}: turn, grip and plates are numbers")
         if kind in FURNITURE:
             p = {"at": [0, 0], "size": list(FURNITURE[kind]), **p}
-            if not _numbers(p["at"], 2) or not _numbers(p["size"], 3) or min(p["size"]) <= 0:
+            if not numbers(p["at"], 2) or not numbers(p["size"], 3) or min(p["size"]) <= 0:
                 raise PoseError(f"{name}: \"at\" is [x, z] and \"size\" is [width, height, depth] in metres")
-        elif not (p.get("at") in WEIGHTS[kind] or _numbers(p.get("at"), 3)):
+        elif not (p.get("at") in WEIGHTS[kind] or numbers(p.get("at"), 3)):
             raise PoseError(f"{name}: \"at\" is [x, y, z] in metres or one of {', '.join(WEIGHTS[kind])}")
         out[name] = p
     return out
@@ -67,13 +62,10 @@ def bar_ends(prop, joints, H):
 
 def _faced(name, frame, rings, fill, faces):
     """A solid whose flat faces are painted one by one, so that its edges show."""
-    pos, rot = frame
     layers = []
     for normal, rows, colour in faces:
-        n = apply(rot, normal)
-        centre = add(pos, apply(rot, (rows[0][1], (rows[0][0] + rows[-1][0]) / 2, rows[0][2])))
         layers.append(([Solid(name, frame, rows, fill=colour, smooth=False, volume=False, line=.7)],
-                       (centre, n, True)))
+                       (apply(frame[1], normal), True)))
     return Solid(name, frame, rings, fill=fill, smooth=False, layers=layers, line=.8)
 
 

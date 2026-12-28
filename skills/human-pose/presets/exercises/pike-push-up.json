@@ -1,0 +1,33 @@
+{
+  "names": ["Pike Push-Ups", "Pike Press", "Pike Headstand Push-Up"],
+  "contacts": {"toes": "floor", "hand": "floor"},
+  "pose": {"hand": "open", "toes": 60},
+  "views": ["left"],
+  "frames": [
+    {
+      "pose": {
+        "pelvis": 134,
+        "neck": -5,
+        "hip": {"flexion": 100, "abduction": 3},
+        "knee": 3,
+        "ankle": -20,
+        "shoulder": {"flexion": 172, "abduction": 8},
+        "elbow": {"flexion": 3, "pronation": 80},
+        "wrist": -60
+      },
+      "caption": "Hips high, arms and back in one line"
+    },
+    {
+      "pose": {
+        "pelvis": 136,
+        "neck": -20,
+        "ankle": 10,
+        "hip": {"flexion": 81, "abduction": 3},
+        "shoulder": {"flexion": 139, "abduction": 48, "rotation": -33},
+        "elbow": {"flexion": 112, "pronation": 48},
+        "wrist": {"flexion": -5, "deviation": -30}
+      },
+      "caption": "Bend the elbows and lower the head towards the floor"
+    }
+  ]
+}

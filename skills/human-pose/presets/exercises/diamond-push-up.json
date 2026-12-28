@@ -1,0 +1,29 @@
+{
+  "names": ["Diamond Push-Ups", "Triangle Push-Up", "Close-Grip Push-Up"],
+  "contacts": {"toes": "floor", "hand": "floor"},
+  "pose": {"hand": "open", "toes": 68},
+  "views": ["front", "left"],
+  "frames": [
+    {
+      "pose": {
+        "pelvis": 72,
+        "neck": -12,
+        "shoulder": {"flexion": 99, "abduction": 17, "rotation": -129},
+        "elbow": {"flexion": 56, "pronation": 16},
+        "wrist": {"flexion": -87, "deviation": -30}
+      },
+      "caption": "Hands close together under the chest, fingers turned in"
+    },
+    {
+      "pose": {
+        "pelvis": 82,
+        "neck": -14,
+        "ankle": 5,
+        "shoulder": {"flexion": 62, "abduction": 36, "rotation": -55},
+        "elbow": {"flexion": 118, "pronation": 85},
+        "wrist": {"flexion": -21, "deviation": -30}
+      },
+      "caption": "Lower the chest to the hands, then push up"
+    }
+  ]
+}

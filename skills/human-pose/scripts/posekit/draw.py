@@ -2,7 +2,7 @@
 from math import cos, hypot, radians, sin
 from xml.sax.saxutils import escape
 
-from .vec import add, apply, dot, mul, sub
+from .vec import apply, dot
 
 VIEWS = {  # name: (azimuth, elevation). Azimuth 90 looks at the figure's left side.
     "front": (0, 0), "back": (180, 0), "left": (90, 0), "right": (-90, 0),
@@ -15,32 +15,25 @@ PALETTE = {
     "shadow": "#e7e8ec", "skin": "#efd9c5", "shirt": "#d5dde6", "shirt_f": "#cfe4de", "shorts": "#66707f", "sole": "#f7f7f5",
     "hair": "#5b4639", "hair_in": "#3f3029", "hair_line": "#3f3029",
     "limb_l": "#5fa0dc", "limb_r": "#f2954f",     # left and right accents: cuffs, bands, shoes
-    "text": "#2b2d33", "muted": "#6d717b",
+    "muted": "#6d717b",
 }
 
 
 class Camera:
-    def __init__(self, azimuth=0, elevation=0, target=(0, 0, 0), distance=None):
-        """distance None is orthographic, otherwise metres from the target."""
+    """Orthographic."""
+
+    def __init__(self, azimuth=0, elevation=0):
         a, e = radians(azimuth), radians(elevation)
-        self.back = (sin(a) * cos(e), sin(e), cos(a) * cos(e))   # target -> camera
+        self.back = (sin(a) * cos(e), sin(e), cos(a) * cos(e))   # figure -> camera
         self.right = (cos(a), 0.0, -sin(a))
         self.up = (-sin(a) * sin(e), cos(e), -cos(a) * sin(e))
-        self.target, self.distance, self.elevation = target, distance, elevation
+        self.elevation = elevation
 
     def project(self, p):
         """(x right, y up, depth towards the camera)."""
-        d = sub(p, self.target)
-        x, y, z = dot(d, self.right), dot(d, self.up), dot(d, self.back)
-        if self.distance:
-            k = self.distance / max(self.distance - z, 0.05)
-            return x * k, y * k, z
-        return x, y, z
+        return dot(p, self.right), dot(p, self.up), dot(p, self.back)
 
-    def faces(self, point, normal):
-        if self.distance:
-            eye = add(self.target, mul(self.back, self.distance))
-            return dot(normal, sub(eye, point)) > 0
+    def faces(self, normal):
         return dot(normal, self.back) > 0.05
 
 
@@ -58,6 +51,16 @@ def hull(points):
             out.append(p)
         return out[:-1]
     return half(pts) + half(reversed(pts))
+
+
+def _box(points):
+    xs, ys = [p[0] for p in points], [p[1] for p in points]
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def _apart(a, b):
+    """Do two boxes have nothing in common?"""
+    return a[0] >= b[2] or b[0] >= a[2] or a[1] >= b[3] or b[1] >= a[3]
 
 
 def _clip(a, b):
@@ -127,7 +130,7 @@ class _Shape:
             for i, (garment, opening) in enumerate(s.layers, 1):
                 if len(layers) <= i:
                     layers.append([])
-                if opening is None or cam.faces(*opening[:2]) == opening[2]:
+                if opening is None or cam.faces(opening[0]) == opening[1]:
                     layers[i] = layers[i] + garment
         layers = [layer for layer in layers if layer]
         solids = [s for layer in layers for s in layer]
@@ -139,10 +142,8 @@ class _Shape:
                         [run for s in layer for run in self._visible(s, cam)])
                        for layer in layers]
         self.outlines = [o for _, _, outlines, _ in self.layers for o in outlines]
-        self.chunks = [c for s in solids if s.volume for c in _chunks(s, flat[id(s)])]
-        xs = [p[0] for o in self.outlines for p in o]
-        ys = [p[1] for o in self.outlines for p in o]
-        self.box = (min(xs), min(ys), max(xs), max(ys))
+        self.chunks = [(c, _box(c)) for s in solids if s.volume for c in _chunks(s, flat[id(s)])]
+        self.box = _box([p for o in self.outlines for p in o])
         depths = [p[2] for pts, _ in meshes for p in pts]
         self.depth = sum(depths) / len(depths)
         # triangles sorted into horizontal bands, so that a lookup reads only a few
@@ -153,6 +154,7 @@ class _Shape:
                 lo, hi = self._band(min(tri[1], tri[4], tri[7])), self._band(max(tri[1], tri[4], tri[7]))
                 for n in range(lo, hi + 1):
                     self.bands[n].append(tri)
+
     @staticmethod
     def _visible(solid, cam):
         """The drawn details, cut where the surface turns away from the camera."""
@@ -160,7 +162,7 @@ class _Shape:
         for colour, width, line in solid.details:
             run = []
             for p, n in line:
-                if cam.faces(p, n):
+                if cam.faces(n):
                     run.append(cam.project(p)[:2])
                 else:
                     runs.append((colour, width, run))
@@ -191,11 +193,15 @@ class _Shape:
         return best
 
 
-def _inside(p, polygons):
-    for poly in polygons:
-        if len(poly) > 2 and all((b[0] - a[0]) * (p[1] - a[1]) >= (b[1] - a[1]) * (p[0] - a[0])
-                                 for a, b in zip(poly, poly[1:] + poly[:1])):
-            return True
+def _inside(x, y, polygons):
+    """polygons: [(box, edges), ...] with an edge as (x, y, dx, dy)."""
+    for (x0, y0, x1, y1), edges in polygons:
+        if x0 <= x <= x1 and y0 <= y <= y1:      # most polygons stop here
+            for ax, ay, dx, dy in edges:
+                if dx * (y - ay) < dy * (x - ax):
+                    break
+            else:
+                return True
     return False
 
 
@@ -207,11 +213,10 @@ def _seam_runs(outlines, other, centre, radius, margin):
     d = margin * .7
     around = [(margin, 0), (-margin, 0), (0, margin), (0, -margin),
               (d, d), (d, -d), (-d, d), (-d, -d)]
-    x0, y0, x1, y1 = (centre[0] - radius - margin, centre[1] - radius - margin,
-                      centre[0] + radius + margin, centre[1] + radius + margin)
-    near = [o for o in other
-            if min(p[0] for p in o) < x1 and max(p[0] for p in o) > x0
-            and min(p[1] for p in o) < y1 and max(p[1] for p in o) > y0]
+    zone = (centre[0] - radius - margin, centre[1] - radius - margin,
+            centre[0] + radius + margin, centre[1] + radius + margin)
+    near = [(box, [(*a, b[0] - a[0], b[1] - a[1]) for a, b in zip(o, o[1:] + o[:1])])
+            for o in other if len(o) > 2 and not _apart(box := _box(o), zone)]
     runs = []
     for o in outlines:
         run = []
@@ -220,8 +225,8 @@ def _seam_runs(outlines, other, centre, radius, margin):
             for i in range(n):
                 p = (a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n)
                 if ((p[0] - centre[0]) ** 2 + (p[1] - centre[1]) ** 2 < radius ** 2
-                        and _inside(p, near)
-                        and all(_inside((p[0] + dx, p[1] + dy), near) for dx, dy in around)):
+                        and _inside(*p, near)
+                        and all(_inside(p[0] + dx, p[1] + dy, near) for dx, dy in around)):
                     run.append(p)
                 else:
                     runs.append(run)
@@ -253,11 +258,10 @@ def order(shapes, cam):
         a = shapes[i]
         for j in range(i):
             b = shapes[j]
-            if (a.box[0] >= b.box[2] or b.box[0] >= a.box[2]
-                    or a.box[1] >= b.box[3] or b.box[1] >= a.box[3]):
+            if _apart(a.box, b.box):
                 continue
             spots = []
-            for poly in (_clip(p, q) for p in a.chunks for q in b.chunks):
+            for poly in (_clip(p, q) for p, near in a.chunks for q, far in b.chunks if not _apart(near, far)):
                 if poly:
                     cx, cy = (sum(p[n_] for p in poly) / len(poly) for n_ in (0, 1))
                     step = max(1, len(poly) // 6)
@@ -293,8 +297,8 @@ def order(shapes, cam):
 class Canvas:
     """A list of drawing commands in pixels, written out as SVG or PNG."""
 
-    def __init__(self, width, height, palette=PALETTE):
-        self.w, self.h, self.pal, self.cmds = width, height, palette, []
+    def __init__(self, width, height):
+        self.w, self.h, self.cmds = width, height, []
 
     def shape(self, polygons, fill, stroke=None, width=0):
         """The union of convex polygons, outlined once around the outside."""
@@ -315,20 +319,20 @@ class Canvas:
     def line(self, pts, stroke, width):
         self.cmds.append(("line", pts, stroke, width))
 
-    def text(self, x, y, s, size=16, fill="text", anchor="middle", bold=False):
-        self.cmds.append(("text", x, y, s, size, fill, anchor, bold))
+    def text(self, x, y, s, size, fill):
+        """Centred on x."""
+        self.cmds.append(("text", x, y, s, size, fill))
 
     def svg(self):
-        c = self.pal
+        c = PALETTE
         out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w:g}" height="{self.h:g}" '
                f'viewBox="0 0 {self.w:g} {self.h:g}" stroke-linejoin="round" stroke-linecap="round">',
                f'<rect width="100%" height="100%" fill="{c["paper"]}"/>']
         for cmd in self.cmds:
             if cmd[0] == "text":
-                _, x, y, s, size, fill, anchor, bold = cmd
-                weight = ' font-weight="bold"' if bold else ""
+                _, x, y, s, size, fill = cmd
                 out.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="Arial, Helvetica, sans-serif" '
-                           f'font-size="{size:g}" fill="{c[fill]}" text-anchor="{anchor}"{weight}>'
+                           f'font-size="{size:g}" fill="{c[fill]}" text-anchor="middle">'
                            f'{escape(s)}</text>')
                 continue
             if cmd[0] == "shape":
@@ -344,14 +348,13 @@ class Canvas:
                            f'stroke-width="{cmd[3]:.2f}"/>')
         return "\n".join(out + ["</svg>\n"])
 
-    def png(self, path, scale=1):
+    def png(self, path):
         try:
             from PIL import Image, ImageDraw, ImageFont
         except ImportError:
             raise SystemExit("PNG output needs Pillow: pip install pillow (SVG works without it)")
-        ss = 3
-        k = scale * ss
-        img = Image.new("RGB", (round(self.w * k), round(self.h * k)), self.pal["paper"])
+        k = 3                                    # drawn larger, then reduced: smooth edges
+        img = Image.new("RGB", (round(self.w * k), round(self.h * k)), PALETTE["paper"])
         d = ImageDraw.Draw(img)
 
         def stroke(pts, color, width):
@@ -362,28 +365,27 @@ class Canvas:
                 d.ellipse((x - r, y - r, x + r, y + r), fill=color)
         for cmd in self.cmds:
             if cmd[0] == "text":
-                _, x, y, s, size, fill, anchor, bold = cmd
+                _, x, y, s, size, fill = cmd
                 font = None
-                for f in (("arialbd.ttf", "DejaVuSans-Bold.ttf") if bold else ("arial.ttf", "DejaVuSans.ttf")):
+                for f in ("arial.ttf", "DejaVuSans.ttf"):
                     try:
                         font = ImageFont.truetype(f, round(size * k))
                         break
                     except OSError:
                         pass
                 font = font or ImageFont.load_default(round(size * k))
-                d.text((x * k, y * k), s, font=font, fill=self.pal[fill],
-                       anchor={"middle": "ms", "start": "ls", "end": "rs"}[anchor])
+                d.text((x * k, y * k), s, font=font, fill=PALETTE[fill], anchor="ms")
                 continue
             if cmd[0] == "shape":
                 polys = [[(x * k, y * k) for x, y in poly] for poly in cmd[1]]
                 if cmd[3]:
                     for poly in polys:
-                        stroke(poly + poly[:1], self.pal[cmd[3]], cmd[4] * 2)
+                        stroke(poly + poly[:1], PALETTE[cmd[3]], cmd[4] * 2)
                 for poly in polys:
-                    d.polygon(poly, fill=self.pal[cmd[2]])
+                    d.polygon(poly, fill=PALETTE[cmd[2]])
             else:
-                stroke([(x * k, y * k) for x, y in cmd[1]], self.pal[cmd[2]], cmd[3])
-        img.resize((round(self.w * scale), round(self.h * scale)), Image.LANCZOS).save(path)
+                stroke([(x * k, y * k) for x, y in cmd[1]], PALETTE[cmd[2]], cmd[3])
+        img.resize((round(self.w), round(self.h)), Image.LANCZOS).save(path)
 
 
 def paint(canvas, solids, cam, to_px, line=1.8, seams=()):

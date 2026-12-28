@@ -44,7 +44,7 @@ class Solid:
         tube: the outline follows every ring, so it may curve inwards (a waist);
         otherwise the solid is convex and its outline is one hull.
         layers: clothing painted straight after this solid: [(solids, opening), ...].
-        opening is None, or (point, direction, wanted): paint only when "that
+        opening is None, or (direction, wanted): paint only when "that
         direction faces the camera" is equal to wanted.
         skin: optional function placing a local point in the world (bending parts).
         """

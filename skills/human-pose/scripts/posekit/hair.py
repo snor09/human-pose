@@ -44,9 +44,9 @@ def _bob_line(turn):
 class Shell:
     """A surface made of quads. facing True shows its outside, False its inside."""
 
-    def __init__(self, name, frame, H, rows, line, fill, facing, details=(), volume=True, around=AROUND):
+    def __init__(self, name, frame, H, rows, line, fill, facing, details=(), around=AROUND):
         self.name, self.fill, self.facing, self.line = name, fill, facing, .9
-        self.weld, self.layers, self.volume = None, [], volume
+        self.weld, self.layers, self.volume = None, [], True
         fine = _smooth(rows)
         top = rows[-1][0]
 
@@ -80,9 +80,7 @@ class Shell:
 
 
 def build(style, frame, H, head_rows):
-    """Returns (colour painted on the head, separate surfaces)."""
-    if style == "none":
-        return [], []
+    """The surfaces of a hair style."""
     if style == "short":
         rows = [(y, cz, a + .0008, b + .0008) for y, cz, a, b, _ in head_rows]
         rows.append((rows[-1][0] + .0006, rows[-1][1], .0002, .0002))
@@ -94,11 +92,11 @@ def build(style, frame, H, head_rows):
         full.append((full[-1][0] + .0006, full[-1][1], .0002, .0002))      # close the crown
         comb = [("hair_line", .7, [(start - n * step, y + rise * n) for n in range(8)])
                 for start, step, y, rise in ((36, -7, .108, .0016), (30, 7, .113, .0004), (24, 6, .120, .0003))]
-        return [], [Shell("hair", frame, H, full, _short_line, "hair", True, comb, around=120)]
+        return [Shell("hair", frame, H, full, _short_line, "hair", True, comb, around=120)]
     strands = [("hair_line", .8, [(18 - n * 3, .129 - n * .0035) for n in range(7)]),
                ("hair_line", .8, [(-62 - n * 1.5, .110 - n * .013) for n in range(8)]),
                ("hair_line", .8, [(74 + n * 1.5, .110 - n * .013) for n in range(8)]),
                ("hair_line", .8, [(150, .110 - n * .013) for n in range(8)]),
                ("hair_line", .8, [(-150, .110 - n * .013) for n in range(8)])]
-    return [], [Shell("hair.in", frame, H, BOB, _bob_line, "hair_in", False),
-                Shell("hair", frame, H, BOB, _bob_line, "hair", True, strands)]
+    return [Shell("hair.in", frame, H, BOB, _bob_line, "hair_in", False),
+            Shell("hair", frame, H, BOB, _bob_line, "hair", True, strands)]

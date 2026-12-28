@@ -2,13 +2,6 @@
   "names": ["Barbell Bench Press", "Flat Bench Press", "Chest Press"],
   "preset": "supine",
   "on": "bench",
-  "props": [
-    {
-      "type": "bench",
-      "at": [0, -0.5],
-      "size": [0.3, 0.45, 1.2]
-    }
-  ],
   "pose": {
     "hip": {"flexion": -6, "abduction": 18},
     "knee": 88,

@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "skills/human-pose/scripts"))
 from posekit.contacts import touch                           # noqa: E402
+from posekit.draw import _seam_runs                          # noqa: E402
 from posekit.skeleton import FOREARM, SHANK, THIGH, UPPER_ARM, PoseError  # noqa: E402
 from posekit.vec import length, sub                          # noqa: E402
 from render import PRESETS, Figure, _plain, expand, load_preset, render                   # noqa: E402
@@ -39,7 +40,7 @@ class Presets(unittest.TestCase):
     def test_every_preset_is_clean_on_both_bodies(self):
         jobs = [(p.stem, body) for p in PRESETS.rglob("*.json") if p.parent.name != "exercises" for body in ("male", "female")]
         self.assertGreaterEqual(len(jobs), 90)
-        with ProcessPoolExecutor(4) as pool:
+        with ProcessPoolExecutor() as pool:
             for job, (found, bones) in zip(jobs, pool.map(preset_report, jobs)):
                 with self.subTest(job):
                     self.assertEqual(found, [])
@@ -171,6 +172,13 @@ class Sequences(unittest.TestCase):
 
 
 class Examples(unittest.TestCase):
+    def test_a_seam_is_found_only_inside_the_other_part(self):
+        def square(x):
+            return [(x, -1), (x + 2, -1), (x + 2, 1), (x, 1)]
+        runs = _seam_runs([square(-1)], [square(0), square(50)], (1, 0), .5, .1)
+        self.assertEqual({round(p[0], 6) for run in runs for p in run}, {1})
+        self.assertEqual(_seam_runs([square(-1)], [square(50)], (1, 0), .5, .1), [])
+
     def test_svg_is_valid(self):
         canvas, _ = render({"preset": "standing", "views": ["front"], "size": 200})
         xml.dom.minidom.parseString(canvas.svg())
@@ -193,8 +201,8 @@ class Examples(unittest.TestCase):
 class Exercises(unittest.TestCase):
     def test_every_exercise_is_clean_on_both_bodies(self):
         jobs = [(p.stem, body) for p in (PRESETS / "exercises").glob("*.json") for body in ("male", "female")]
-        self.assertGreaterEqual(len(jobs), 46)
-        with ProcessPoolExecutor(4) as pool:
+        self.assertGreaterEqual(len(jobs), 72)
+        with ProcessPoolExecutor() as pool:
             for job, found in zip(jobs, pool.map(exercise_report, jobs)):
                 with self.subTest(job):
                     self.assertEqual(found, [])

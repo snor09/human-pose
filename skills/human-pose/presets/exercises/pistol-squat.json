@@ -1,0 +1,26 @@
+{
+  "names": ["Pistol Squats", "Single-Leg Squat", "One-Leg Squat"],
+  "contacts": {"foot_l": "floor"},
+  "pose": {"hand": "open"},
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {
+      "pose": {"hip_l": {"abduction": -7}, "hip_r": 28, "knee_r": 5, "shoulder": 60, "elbow": 5},
+      "caption": "Stand on one leg, the other leg straight ahead"
+    },
+    {
+      "pose": {
+        "pelvis": {"pitch": 18, "roll": 4},
+        "spine": {"flexion": 27, "side": 2},
+        "neck": -25,
+        "hip_l": {"flexion": 129, "abduction": -3, "rotation": 8},
+        "knee_l": 131,
+        "hip_r": {"flexion": 99, "abduction": -8},
+        "ankle_r": 10,
+        "shoulder": {"flexion": 130, "abduction": 2},
+        "elbow": 5
+      },
+      "caption": "Sit down slowly, heel on the floor, then switch legs"
+    }
+  ]
+}

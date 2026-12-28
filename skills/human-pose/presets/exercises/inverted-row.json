@@ -1,0 +1,29 @@
+{
+  "names": ["Inverted Rows", "Australian Pull-Up", "Bodyweight Row", "Body Row"],
+  "balance": false,
+  "contacts": {"hand": "barbell"},
+  "pose": {"hand": "grip", "ankle": -5},
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {
+      "props": [{"type": "barbell", "at": [0, 0.92, -0.47], "grip": 0.6, "plates": 0}],
+      "pose": {
+        "pelvis": -79,
+        "neck": 5,
+        "shoulder": {"flexion": 80, "abduction": 12},
+        "elbow": {"flexion": 5, "pronation": 80}
+      },
+      "caption": "Hang under the bar, heels on the floor, body straight"
+    },
+    {
+      "props": [{"type": "barbell", "at": [0, 0.92, -0.3], "grip": 0.6, "plates": 0}],
+      "pose": {
+        "pelvis": -56,
+        "neck": 5,
+        "shoulder": {"flexion": -10, "abduction": 50},
+        "elbow": {"flexion": 110, "pronation": 80}
+      },
+      "caption": "Pull the chest to the bar, shoulder blades together"
+    }
+  ]
+}

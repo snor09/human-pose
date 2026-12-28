@@ -1,0 +1,18 @@
+{
+  "names": ["Nordic Hamstring Curl", "Nordic Ham Curl", "Natural Ham Curl"],
+  "balance": false,
+  "views": ["three-quarter", "left"],
+  "pose": {"hip": {"abduction": 4}, "ankle": 5, "toes": 60, "hand": "open"},
+  "frames": [
+    {
+      "props": [{"type": "barbell", "at": [0, 0.225, -0.36], "plates": 0.225}],
+      "pose": {"knee": 93, "shoulder": {"flexion": 35, "abduction": 8}, "elbow": 95},
+      "caption": "Kneel tall, heels held under a loaded bar"
+    },
+    {
+      "props": [{"type": "barbell", "at": [0, 0.225, -0.64], "plates": 0.225}],
+      "pose": {"pelvis": 42, "neck": -8, "knee": 51, "shoulder": {"flexion": 45, "abduction": 8}, "elbow": 70},
+      "caption": "Lean forward slowly from the knees, hips straight"
+    }
+  ]
+}

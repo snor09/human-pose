@@ -112,10 +112,9 @@ def _foot(H, joints, side, scale, toes):
                      weld=name, tube=True, skin=flex, **kw)
 
     def under(rows_, bend):
-        """The sole seen from below, painted only when that stretch faces the camera."""
+        """The sole seen from below, painted only when that stretch faces the camera. bend: degrees at the toes."""
         down = apply(ankle_rot, apply(rx(-bend), (0, -1, 0)))
-        middle = flex((0, 0, rows_[len(rows_) // 2][0] * H))
-        return [part(rows_, "sole", line=.8)], (add(middle, mul(down, .001)), down, True)
+        return [part(rows_, "sole", line=.8)], (down, True)
 
     sole = [(z, w + .0008, min(.0075, top), c, 0) for z, w, top, c, _ in rows]
     upper = [(z, w, max(top, .0085), c, .005) for z, w, top, c, _ in rows]
@@ -264,8 +263,8 @@ def build(joints, pose, height=1.75, body="male"):
     def rings(rows, dy=0.0):
         return [((y + dy) * H, 0, cz * H, a * H, b * H, sq) for y, cz, a, b, sq in rows]
 
-    def arc(t, start, end, bow, facing=FRONT):
-        return [(t + bow * (1 - (n / 4 - 1) ** 2), facing + start + (end - start) * n / 8)
+    def arc(t, start, end, bow):
+        return [(t + bow * (1 - (n / 4 - 1) ** 2), FRONT + start + (end - start) * n / 8)
                 for n in range(9)]
 
     skin = _trunk_skin(j, pose, H)
@@ -340,10 +339,8 @@ def build(joints, pose, height=1.75, body="male"):
     throat = [(-.012 * H, .026 * n, .027 * n, .003 * H), (.034 * H, .027 * n, .027 * n, -.004 * H)]
     neck = limb("neck", j["head"], throat, weld="trunk")
     # the neck comes out of the collar, whose opening tilts forward
-    chest_pos, chest_rot = j["thorax"]
-    collar = (add(chest_pos, apply(chest_rot, (0, (.844 - THORAX_Y) * H, 0))),
-              apply(chest_rot, (0, 1, .4)), True)
-    hem = (j["lumbar"][0], apply(j["lumbar"][1], (0, -1, 0)), True)
+    collar = apply(j["thorax"][1], (0, 1, .4)), True
+    hem = apply(j["lumbar"][1], (0, -1, 0)), True
     trunk = Solid("trunk", None, rings(TRUNK), tube=True, skin=skin, weld="trunk", layers=[
         ([shorts, *seat], None), ([shirt, *cloth], None),
         ([limb("throat", j["head"], cut(throat, -.012 * H, .020 * H), caps=(1, .5), volume=False)], collar),
@@ -362,9 +359,8 @@ def build(joints, pose, height=1.75, body="male"):
         (.060, .006, .0455, .055, 2.0), (.085, .002, .0455, .056, 2.0),
         (.108, -.001, .037, .046, 2.0), (.121, -.002, .025, .032, 2.0),
         (.128, -.002, .013, .017, 2.0), (.1305, -.002, .003, .004, 2.0)]
-    painted, locks = hair.build(look["hair"], j["head"], H, skull)
+    locks = hair.build(look["hair"], j["head"], H, skull)
     head = Solid("head", j["head"], rings(skull), weld="head",
-        layers=[(painted, None)] if painted else [],
         details=[("ink", 1.4, across(3.9, .32, .52)), ("ink", 1.4, across(3.9, -.32, -.52)),
                  ("detail", .9, across(4.36, .22, .66, .11)), ("detail", .9, across(4.36, -.22, -.66, .11)),
                  ("detail", 1, across(2.1, -.27, .27))])
@@ -401,12 +397,11 @@ def build(joints, pose, height=1.75, body="male"):
                 colour = next((c for lo, hi, c in wear if lo <= t0 and t1 <= hi), "skin")
                 pieces.append(stretch(t0, t1, colour, ends=(caps[0] if t0 == 0 else 0,
                                                             caps[1] if t1 == marks[-1] else 0)))
-            pos, rot = j[joint]
             worn = []
-            tip = (add(pos, apply(rot, (0, -marks[len(marks) // 2] * unit_, 0))), apply(rot, (0, -1, 0)))
+            tip = apply(j[joint][1], (0, -1, 0))
             if wear:
-                worn = ([(p, (*tip, True)) for p in pieces]
-                        + [(p, (*tip, False)) for p in reversed(pieces)])
+                worn = ([(p, (tip, True)) for p in pieces]
+                        + [(p, (tip, False)) for p in reversed(pieces)])
             parts.append(limb(name, j[joint], profile, caps=caps, layers=worn, details=details))
         bone("upper_arm", f"shoulder_{s}", UPPER_ARM, caps=(.52, 1),
              wear=[(0, look["sleeve"], look["shirt"]), (look["sleeve"], look["sleeve"] + .06, fill)])

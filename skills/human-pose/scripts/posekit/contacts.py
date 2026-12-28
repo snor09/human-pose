@@ -13,6 +13,11 @@ GRIP = (.027, -.062, 0)         # centre of a held bar in the hand's axes, x tow
 ROUNDS = 12                     # the shoulder blade moves with the arm, so reaching is repeated
 
 
+def numbers(value, count):
+    return isinstance(value, list) and len(value) == count and all(
+        isinstance(v, (int, float)) and not isinstance(v, bool) for v in value)
+
+
 def normalise_contacts(contacts, start=None):
     """{'foot_l': 'floor', a prop's name or [x, y, z]}; 'foot' sets both sides, null removes a contact."""
     if not isinstance(contacts, dict):
@@ -23,9 +28,7 @@ def normalise_contacts(contacts, start=None):
         kind = key[:-2] if sided else key
         if kind not in KINDS:
             raise PoseError(f"unknown contact '{key}', use one of {', '.join(KINDS)}")
-        point = isinstance(value, list) and len(value) == 3 and all(
-            isinstance(v, (int, float)) and not isinstance(v, bool) for v in value)
-        if not (point or value is None or isinstance(value, str)):
+        if not (numbers(value, 3) or value is None or isinstance(value, str)):
             raise PoseError(f"contact {key}: expected \"floor\", the name of a prop or [x, y, z] in metres, got {value!r}")
         for name in [key] if sided else [f"{kind}_l", f"{kind}_r"]:
             out.pop(name, None)

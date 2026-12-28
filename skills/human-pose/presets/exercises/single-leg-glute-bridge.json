@@ -1,0 +1,31 @@
+{
+  "names": ["Single-Leg Hip Bridge", "One-Leg Glute Bridge", "Single Leg Bridge"],
+  "views": ["right"],
+  "contacts": {"foot_r": "floor"},
+  "pose": {"hip": {"abduction": 4}, "hand": "open"},
+  "frames": [
+    {
+      "pose": {
+        "pelvis": -90,
+        "hip": 58,
+        "knee": 122,
+        "knee_l": 63,
+        "shoulder": {"flexion": -10, "abduction": 10},
+        "elbow": {"flexion": 6, "pronation": 60}
+      },
+      "caption": "One foot on the floor, the other leg straight"
+    },
+    {
+      "pose": {
+        "pelvis": -114,
+        "neck": 24,
+        "shoulder": {"flexion": -35, "abduction": 10},
+        "elbow": {"flexion": 4, "pronation": 60},
+        "hip": 0,
+        "knee_r": 112,
+        "knee_l": 3
+      },
+      "caption": "Lift the hips until body and leg are in line, then switch legs"
+    }
+  ]
+}

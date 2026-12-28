@@ -9,8 +9,8 @@ from math import acos, degrees
 
 from .vec import IDENTITY, add, apply, chain, mul, rx, ry, rz
 
-UPPER_ARM, FOREARM, HAND = 0.186 - 0.014, 0.146, 0.108
-THIGH, SHANK, FOOT = 0.245, 0.246, 0.152
+UPPER_ARM, FOREARM = 0.186 - 0.014, 0.146
+THIGH, SHANK = 0.245, 0.246
 ANKLE_HEIGHT = 0.039
 HIP_HEIGHT = THIGH + SHANK + ANKLE_HEIGHT      # 0.530
 # hip and shoulder joints: distance from the midline; how far the shoulders sit forward
@@ -93,7 +93,7 @@ def elevation(arm):
     return degrees(acos(max(-1.0, min(1.0, arm[1][1]))))
 
 
-def solve(pose, height=1.75, root=None, facing=0.0, body="male"):
+def solve(pose, height=1.75, root=None, body="male"):
     """Forward kinematics. `pose` must be normalised.
 
     Returns {joint: (position, rotation)}. Every rotation maps the joint's local
@@ -110,7 +110,7 @@ def solve(pose, height=1.75, root=None, facing=0.0, body="male"):
 
     a = pose["pelvis"]
     out["pelvis"] = (root or (0.0, HIP_HEIGHT * H, 0.0),
-                     chain(ry(facing + a["turn"]), rx(a["pitch"]), rz(-a["roll"])))
+                     chain(ry(a["turn"]), rx(a["pitch"]), rz(-a["roll"])))
     a = pose["spine"]
     half = chain(ry(a["twist"] / 2), rx(a["flexion"] / 2), rz(-a["side"] / 2))
     child("pelvis", "lumbar", (0, LUMBAR_Y - HIP_HEIGHT, 0), half)

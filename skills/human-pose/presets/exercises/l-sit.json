@@ -1,0 +1,16 @@
+{
+  "names": ["L-Sit Hold", "Parallel Bar L-Sit"],
+  "ground": false,
+  "balance": false,
+  "props": [
+    {"type": "barbell", "name": "bar_l", "at": [0.27, 0.35, 0], "turn": 90, "grip": 0.01, "plates": 0},
+    {"type": "barbell", "name": "bar_r", "at": [-0.27, 0.35, 0], "turn": -90, "grip": 0.01, "plates": 0}
+  ],
+  "contacts": {"hand_l": "bar_l", "hand_r": "bar_r"},
+  "pose": {"hand": "grip", "shoulder": {"flexion": 4, "abduction": 14, "raise": -6}, "elbow": 2, "ankle": -30},
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {"pose": {"pelvis": -8, "hip": 112, "knee": 125}, "caption": "Arms straight, shoulders down, knees up"},
+    {"pose": {"pelvis": -6, "hip": 84}, "caption": "Straighten the legs in front and hold"}
+  ]
+}

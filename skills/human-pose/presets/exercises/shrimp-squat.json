@@ -1,0 +1,28 @@
+{
+  "names": ["Shrimp Squats", "Skater Squat"],
+  "contacts": {"foot_l": "floor"},
+  "balance": true,
+  "pose": {"hand": "open"},
+  "views": ["three-quarter", "left"],
+  "frames": [
+    {
+      "pose": {"hip_l": {"abduction": -7}, "knee_r": 95, "ankle_r": -20, "shoulder": 70, "elbow": 5},
+      "caption": "Stand on one leg, the other foot lifted behind"
+    },
+    {
+      "pose": {
+        "pelvis": {"pitch": 42, "roll": 2},
+        "spine": 20,
+        "neck": -30,
+        "hip_l": {"flexion": 120, "abduction": -7, "rotation": 7},
+        "knee_l": 106,
+        "hip_r": {"flexion": 30, "abduction": 1},
+        "knee_r": 125,
+        "ankle_r": -30,
+        "shoulder": {"flexion": 146},
+        "elbow": 5
+      },
+      "caption": "Lower until the back knee is just above the floor, then switch legs"
+    }
+  ]
+}

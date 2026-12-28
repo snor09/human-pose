@@ -29,7 +29,7 @@ The script knows English names, and Sanskrit ones for asanas. You are the transl
 | "panca piana", "développé couché" | `bench-press` |
 | "cane a testa in giù", "下犬式" | `downward-dog` |
 
-- Pick by movement, not by word. A "bridge" in a workout is `glute-bridge`; in a yoga class it is `bridge`. A "squat" to follow step by step is `bodyweight-squat`; `squat` is only the low position.
+- Pick by movement, not by word. A "bridge" in a workout is `glute-bridge`; in a yoga class it is `bridge`. A "squat" to follow step by step is `bodyweight-squat`; `squat` is only the low position. In the same way the two-step push-up is `floor-push-up`; `push-up` is only the top.
 - If nothing in the list is the same movement, build it (see below) and say that it is not a ready-made one. Do not hand over a similar exercise under the requested name: someone may train with it.
 - If the name could mean two different movements and the context does not settle it, ask.
 

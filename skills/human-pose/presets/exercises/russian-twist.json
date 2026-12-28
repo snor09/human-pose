@@ -1,0 +1,21 @@
+{
+  "names": ["Russian Twists", "Seated Twist"],
+  "contacts": {"foot": "floor"},
+  "pose": {
+    "pelvis": -42,
+    "spine": {"flexion": 12},
+    "neck": 10,
+    "hip": {"flexion": 96, "abduction": 4},
+    "knee": 98,
+    "hand": "fist",
+    "shoulder": {"flexion": 32, "abduction": 12, "rotation": -47},
+    "elbow": {"flexion": 73, "pronation": -32},
+    "wrist": {"flexion": -39, "deviation": 10}
+  },
+  "views": ["three-quarter", "front"],
+  "frames": [
+    {"caption": "Sit, lean back with a straight back, hands together"},
+    {"pose": {"spine": {"twist": 42}}, "caption": "Turn the chest to one side, knees still"},
+    {"pose": {"spine": {"twist": -42}}, "caption": "Back through the centre, then to the other side"}
+  ]
+}
